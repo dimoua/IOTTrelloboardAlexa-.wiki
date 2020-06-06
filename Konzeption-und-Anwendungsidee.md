@@ -29,3 +29,9 @@ Durch das Diktieren eines jeweiligen Task und der Verantwortlicher wird eine
 Durch diktieren eines Fach Bezeichnung wird ein LESE- Methode auf der Datenbank ausgeführt. Dadurch wird die neuen Termine Informationen ausgelesen. Nachdem die neuen Termine Informationen in die Datenbank ausgelesen wurden, wird der Vorgang durch Alexa bestätigt. Falls es Änderungen an den Termin stattgefunden haben, wird diese Meldung ausgegeben.
 ##################################################
 
+7.	Value Proposition Canvas.
+
+Das Value Proposition Canvas von Ostenwalder wurde in dieses Projekt eingesetzt um die Bedürfnisse der Nutzer zu identifizieren und die entsprechende Lösung vorzuschlagen um sein Schmerzen zu linden.
+Das Value Proposition Canvas ist in zwei Bereiche eingeteilt: auf der rechten Seite wird das Kundensegment ausgewählt und auf der linken Seite wird die Value Proposition gegenüber detailliert dargestellt. 
+
+
