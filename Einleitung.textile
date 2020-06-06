@@ -35,7 +35,7 @@ Aufgabe Liste
 - Dokumention (Erstellung von MVP, Value Proposition Canvas, Embbedded Konzept und IOT Konzepte Beschreibung)
 - Erklärvideo
 
-4.Das Brainstorming.
+4. Das Brainstorming.
 
 Nachdem ersten beiden IOT Vorlesungen, die wir absolviert haben, ging es darum die erworbenen Kenntnissen in der Praxis umzusetzen. Dafür haben wir uns am Ende der letzten Vorlesung in einer Gruppen von drei Personen zusammengeschlossen und uns für das Projekt 'IOT Task Board Erstellung anhand natürliches Sprachliches Interaktion mit Alexa' entschieden.
 
