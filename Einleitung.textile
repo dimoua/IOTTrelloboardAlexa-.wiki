@@ -26,11 +26,10 @@ Martine Tsafack hat die administrativen Tätigkeiten übernommen. Hierbei ging e
 Aufgabe Liste
 
 - Basics (Ideen Entwurf und Wissenschaftliche Recherche)
-- Setup développement Environnement (Auswahl zwischen Git, maven und bitbucket)
-- Install Google depedencies 
+- Setup développement Environnement (Auswahl zwischen Git, maven und bitbucket) 
 - Install alexa skill dependencies 
 - Aws CLI for deployment via commando 
-- Implementierung API call from lambda to Google Services.
+- Implementierung API call von Trello zu lambda.
 - Data model (Fragen zu alexa, new data types definieren, Lesen und handling von request parameters)
 - Dokumention (Erstellung von MVP, Value Proposition Canvas, Embbedded Konzept und IOT Konzepte Beschreibung)
 - Erklärvideo
