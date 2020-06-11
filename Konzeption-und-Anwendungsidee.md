@@ -3,7 +3,7 @@
 An der Hochschule Reutlingen, ist der Studiengang ‚Services Computing als Berufsbegleitender Studiengang angeboten und durch die Corona Krise müssen alle Vorlesungen online erfolgen. Das physische Treffen von Studenten für Gruppen Arbeit ist zurzeit unmöglich.
  
 Diese Situation führt dazu, dass jeder Kurs Teilnehmer bzw. Gruppen Mitglieder seine eigenen Notizen in Bezug auf Aufgabe, die zu erledigen sind, durchführt und am Ende des Tages sind die Informationen in Bezug auf diese Aufgabe Aufteilung/ Abgabe Datum und deren verantwortlicher Inkonsistenz und manchmal auch nicht mehr Aktuell.
-Das hat zufolge, dass die Gruppen Arbeit zwischen Studenten nicht immer funktioniert da manche Aufgabe doppelt, zum Teil oder gar nicht durchgeführt werden. Die Zusammen Arbeit Klima im Team und die Ergebnis Noten werden einfach schlecht. Studenten werden Traurig, unmotiviert und könnten daraus auch die Entscheidung treffen das Studium abbrechen. 
+Das hat zufolge, dass die Gruppen Arbeit zwischen Studenten nicht immer funktioniert da manche Aufgabe doppelt, zum Teil oder gar nicht durchgeführt werden. Die Zusammen Arbeit Klima im Team und die Ergebnis Noten werden einfach schlecht. Studenten werden Traurig, unmotiviert und könnten daraus auch die Entscheidung treffen das Studium abzubrechen. 
 
 5.	Service Beschreibung 
 
