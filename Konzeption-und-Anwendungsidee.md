@@ -28,7 +28,7 @@ Das Value Proposition Canvas ist in zwei Bereiche eingeteilt: auf der rechten Se
 
 Das Kunden Segment
 
-Unter das Kundensegment wird der Kunden Aufgabe und die Probleme die Probleme der Kunde lösen möchte beschrieben  
+Unter das Kundensegment wird der Kunden Aufgabe und die Probleme der Kunde lösen möchte beschrieben  
 #####################################################################################################################
 diese Teil muss in der Modell hinzugefügt werden. 
 Gains:
