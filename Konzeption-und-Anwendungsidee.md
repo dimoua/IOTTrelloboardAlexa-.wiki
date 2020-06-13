@@ -7,7 +7,7 @@ Das hat zufolge, dass die Gruppen Arbeit zwischen Studenten nicht immer funktion
 
 5.	Service Beschreibung 
 
-Die Serviceidee beschäftigt sich mit der automatische einlegen bzw entfernen von Task in der Trello Board, welche über Alexa sprachlich aufgerufen und eingetragen werden kann. Dies erspart dem Anwender bzw. die Berufsbegleitenden Studenten der HHZ, die Tasks manuell einzutragen bzw. zu beschreiben, sich die Abgabe Datum zu merken und das verschafft eine klare Übersicht über die Aufgabe Aufteilung im Team. Da die Aufgabe Liste jederzeit von allen Teilnehmern online greifbar, konsistent ist, werden immer alle Gruppen Mitglieder zeitnah informiert, wenn etwas sich in der Liste geändert bzw. erledigt hat und wer ist dafür verantwortlich. Die Kommunikation im Team ist erleichtert und verbessert.
+Die Serviceidee beschäftigt sich mit der automatische einlegen bzw entfernen von Task in der Trello Board, welche über Alexa sprachlich aufgerufen und eingetragen werden kann. Dies erspart dem Anwender bzw. die Berufsbegleitenden Studenten der HHZ, die Tasks manuell einzutragen bzw. zu beschreiben, sich die Abgabe Datum zu merken und das verschafft eine klare Übersicht über die Aufgabe Aufteilung im Team. Da die Aufgabe Liste jederzeit von allen Teilnehmern online greifbar, konsistent ist, werden immer alle Gruppen Mitglieder zeitnah informiert, wenn etwas sich in der Liste geändert bzw. erledigt hat und wer ist dafür verantwortlich. Die Kommunikation im Team dadurch ist erleichtert und verbessert.
 
 #####################################################
 Hier muss noch die technische Beschreibung durchgeführt werden
