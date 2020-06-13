@@ -7,9 +7,10 @@ Das hat zufolge, dass die Gruppen Arbeit zwischen Studenten nicht immer funktion
 
 5.	Service Beschreibung 
 
-Die Service Idee beschäftigt sich mit dem automatischen Einlegen bzw Entfernen von Task in der Trello Board, welche über Alexa sprachlich aufgerufen und eingetragen werden kann. Dies erspart dem Anwender bzw. die Berufsbegleitenden Studenten der HHZ, die Tasks manuell einzutragen und deren Verantwortlicher zu merken, der Bearbeitungsstatus der Task manuell einzugeben, sich die Abgabe Datum zu merken und das verschafft eine klare Übersicht über die Aufgabe Aufteilung im Team. Da die Aufgabe Liste jederzeit von allen Teilnehmern online greifbar, konsistent ist, werden immer alle Gruppen Mitglieder zeitnah informiert, wenn etwas sich in der Liste geändert bzw. erledigt hat und wer ist dafür verantwortlich. 
-Die Kommunikation im Team und die Zusammenarbeit ist dadurch erleichtert. Es führt auch zu ein besseren Projekt Ergebnis und die Zeit wird im Team besser organisiert da manche Task nicht doppelt erledigt werden oder vergessen werden.
-
+Die Service Idee beschäftigt sich mit dem automatischen Einlegen bzw Entfernen von Task in der Trello Board im Form vom Listen mit verschiedene Bearbeitungsstatus, welche über Alexa sprachlich aufgerufen, eingetragen und wiedergeben werden kann. 
+Dies erspart dem Anwender bzw. die Berufsbegleitenden Studenten der HHZ die Zeit da die Tasks, das Abgabe Datum, die Status und der jeweiligen Verantwortlicher nicht mehr manuell geschrieben werden soll.Das Programm verwaltet die Information Zentral, die von alle Gruppen Mitgliedern online sichtbar und Zeitnah aktualisierbar sind.
+Somit werden Daten Inkonsistenz vermieden sowie die Zusammenarbeit im Team besser organisiert. Eine klare Übersicht über die Aufgabe Aufteilung im Team wird verschaffen. 
+Es führt auch zu ein besseren Projekt Ergebnis und Studenten Zufriedenheit.
 
 6.  Minimum Viable Product (MVP)
 
