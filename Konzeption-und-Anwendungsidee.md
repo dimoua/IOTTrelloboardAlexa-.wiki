@@ -15,7 +15,7 @@ Es führt auch zu ein besseren Projekt Ergebnis und Studenten Zufriedenheit.
 6.  Minimum Viable Product (MVP)
 
 Das MVP beschreibt das zu erreichende Produkt mit den minimalen Anforderungen und Eigenschaften. Unsere minimalen Anforderungen an das Produkt werden mit folgendem Scenario beschrieben:
-Alexa soll einen Trello Board öffnen. Durch einen sprachliche Befehl, wird eine INSERT-Methode aufgerufen und einen Eintrag in der Trello Board als Task erstellt. Dadurch wird dieser Task in der Trello Board geschrieben.Nachdem dieser Task auf den Trello Board geschrieben wurde, wird der Vorgang durch Alexa betätigt.
+Alexa soll einen Trello Board öffnen. Durch einen sprachliche Befehl, wird eine INSERT-Methode aufgerufen und einen Eintrag in der Trello Board Liste als Task erstellt. Dadurch wird dieser Task in der Trello Board geschrieben.Nachdem dieser Task auf den Trello Board geschrieben wurde, wird der Vorgang durch Alexa betätigt.
 Weiterhin soll es möglich sein , Task aus der Trello Board Liste zu entfernen, der Task Liste per Sprach befehl auszugeben sowie nach erfolgreiche Erledigung der Task auf die erledigten Task Liste zu setzen.
 
 
