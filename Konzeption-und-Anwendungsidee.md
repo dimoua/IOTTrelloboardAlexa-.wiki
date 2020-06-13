@@ -26,3 +26,42 @@ Das Value Proposition Canvas von Ostenwalder wurde in dieses Projekt eingesetzt 
 Das Value Proposition Canvas ist in zwei Bereiche eingeteilt: auf der rechten Seite wird das Kundensegment ausgewählt und auf der linken Seite wird die Value Proposition gegenüber detailliert dargestellt. 
 
 
+Das Kunden Segment
+
+Unter das Kundensegment wird der Kunden Aufgabe und die Probleme die Probleme der Kunde lösen möchte beschrieben  
+#####################################################################################################################
+diese Teil muss in der Modell hinzugefügt werden. 
+Gains:
+. zentrale Trello Task Liste und online erreichbar
+. keine Manuellen Prozesse mehr erforderlich 
+. Benutzerfreundliche Anpassung oder Abfrage der Task Liste 
+. Gemeinschaftliche Liste(synchrone Bearbeitung ) 
+
+Pains:
+.Zeit Verschwendung durch die doppelt oder nicht Erledigung der Arbeit.
+.Demotivation von Studenten wenn die Arbeit nicht erledigt wurde
+.Gestresst da keine Überblick über die Arbeit gibt.
+
+Customer Jobs:
+.Aufgabe aufschreiben 
+.Aufgabe entsprechend verteilen
+.Projekt vollständig durchführen
+.Aufgabe Status schreiben
+
+**Die Frage daraus ist wie kann am besten die Aufgabe im Team verteilt werden und eine komfortable Status Überblick verschaffen.**
+
+Value Proposition
+Gain Creator
+.Zugriff auf verschiedenen IOT Geräte
+.Befehl über Sprache Steuerung möglich
+.Komprimierte Information Darstellung
+
+Pains-Relievers
+.kein manuellen Aufschreiben der Liste.
+.Zentraler Task Liste 
+.Wiedergabe und Anpassung über Sprachsteuerung
+ 
+Product und Services
+.Amazon Echo 
+.Automatisierung von Task Prozess Liste Aufteilung
+.Smartphone App
