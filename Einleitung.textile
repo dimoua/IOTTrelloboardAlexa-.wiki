@@ -13,10 +13,11 @@ Martine Tsafack
 
 Um das IOT Hackathon Projekt erfolgreich durchzuführen, wurde erstmal eine Liste mit den verschiedenen Meilensteinen erstellt und die Aufgaben entsprechend verteilt.
 Die 3 Team Mitglieder haben sich in alle Aufgaben Teil gegenseitig unterstützt und anhand die jeweiligen Feedback das Projekt erfolgreich abgeschlossen. 
-Das Projekt wurde in 3 Großen Aufgaben verteilt: 
+Das Projekt wurde in 4 Großen Aufgaben verteilt: 
 
 	Die Frontend Entwicklung
-	Die Backend Entwicklung 
+	Die Backend Entwicklung
+        Der Software Test
 	Die Administrativen Tätigkeiten.
 
 Arnaud Kamlo und Eric Manjone haben sich sowohl um die Frontend als auch um die Backend Entwicklung gekümmert. Sie haben sich auseinander mit dem Zusammenspiel zwischen dem Benutzer, Amazon Echo und das Trello Board gesetzt, die Implementierung von API call from Lambda to Google Services.
