@@ -7,28 +7,17 @@ Das hat zufolge, dass die Gruppen Arbeit zwischen Studenten nicht immer funktion
 
 5.	Service Beschreibung 
 
-Die Serviceidee beschäftigt sich mit der automatische einlegen bzw entfernen von Task in der Trello Board, welche über Alexa sprachlich aufgerufen und eingetragen werden kann. Dies erspart dem Anwender bzw. die Berufsbegleitenden Studenten der HHZ, die Tasks manuell einzutragen bzw. zu beschreiben, sich die Abgabe Datum zu merken und das verschafft eine klare Übersicht über die Aufgabe Aufteilung im Team. Da die Aufgabe Liste jederzeit von allen Teilnehmern online greifbar, konsistent ist, werden immer alle Gruppen Mitglieder zeitnah informiert, wenn etwas sich in der Liste geändert bzw. erledigt hat und wer ist dafür verantwortlich. Die Kommunikation im Team ist dadurch erleichtert und verbessert.
+Die Service Idee beschäftigt sich mit dem automatischen Einlegen bzw Entfernen von Task in der Trello Board, welche über Alexa sprachlich aufgerufen und eingetragen werden kann. Dies erspart dem Anwender bzw. die Berufsbegleitenden Studenten der HHZ, die Tasks manuell einzutragen und deren Verantwortlicher zu merken, der Bearbeitungsstatus der Task manuell einzugeben, sich die Abgabe Datum zu merken und das verschafft eine klare Übersicht über die Aufgabe Aufteilung im Team. Da die Aufgabe Liste jederzeit von allen Teilnehmern online greifbar, konsistent ist, werden immer alle Gruppen Mitglieder zeitnah informiert, wenn etwas sich in der Liste geändert bzw. erledigt hat und wer ist dafür verantwortlich. 
+Die Kommunikation im Team und die Zusammenarbeit ist dadurch erleichtert. Es führt auch zu ein besseren Projekt Ergebnis und die Zeit wird im Team besser organisiert da manche Task nicht doppelt erledigt werden oder vergessen werden.
 
-#####################################################
-Hier muss noch die technische Beschreibung durchgeführt werden
-wie z.B.
-Hierzu wird ein API verwendet um der Zugriff auf der Google Kalender zu ermöglichen. Die Gewonnen Informationen werden in …
-
-ci dessous commentaire d'Arnaud
-Avec l Architecture ci on n'utilise plus botTalk. On utilise plutôt Amazon aws lambda. Donc la même architecture de la fois dernière. Der Nutzer fragt Alexa z.B. was auf seine to do liste steht. Alexa bekommt die Anfrage und leitet weiter an eine aws lambda funktion weiter. Die lambda Funktion nimmt die Anfrage entgegen, macht eine REST Anfrage zu dem Trello Board und schickt das Ergebnis an Alexa zurück. Alexa gibt die Antwort an dem Nutzer weiter.
-#############################################################################################
 
 6.  Minimum Viable Product (MVP)
 
 Das MVP beschreibt das zu erreichende Produkt mit den minimalen Anforderungen und Eigenschaften. Unsere minimalen Anforderungen an das Produkt werden mit folgendem Scenario beschrieben:
-Alexa soll einen Eintrag in der Trello Board als Task erstellen bzw. auch entfernen , den Status setzen.
-Durch das Diktieren eines jeweiligen Task und der Verantwortlicher wird je nachdem eine SCHREIBE, LESE oder Lösche- Methode auf die Datenbank ausgeführt. Dadurch wird der Task in der Trello Board entweder geschrieben,aktualisiert oder gelöscht.
+Alexa soll einen Trello Board öffnen. Durch einen sprachliche Befehl, wird eine INSERT-Methode aufgerufen und einen Eintrag in der Trello Board als Task erstellt. Dadurch wird dieser Task in der Trello Board geschrieben.Nachdem dieser Task auf den Trello Board geschrieben wurde, wird der Vorgang durch Alexa betätigt.
+Weiterhin soll es möglich sein , Task aus der Trello Board Liste zu entfernen, der Task Liste per Sprach befehl auszugeben sowie nach erfolgreiche Erledigung der Task auf die erledigten Task Liste zu setzen.
 
-###########################################################
-muss man noch ergänzen wie z.B.
- 
-Durch diktieren eines Fach Bezeichnung wird ein LESE- Methode auf der Datenbank ausgeführt. Dadurch wird die neuen Termine Informationen ausgelesen. Nachdem die neuen Termine Informationen in die Datenbank ausgelesen wurden, wird der Vorgang durch Alexa bestätigt. Falls es Änderungen an den Termin stattgefunden haben, wird diese Meldung ausgegeben.
-##################################################
+
 
 7.	Value Proposition Canvas.
 
