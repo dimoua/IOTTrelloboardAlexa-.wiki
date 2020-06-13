@@ -11,7 +11,7 @@ Martine Tsafack
 
 3. Projektverantwortlichkeit 
 
-Um das IOT Hackathon Projekt erfolgreich durchzuführen. Wurde erstmal eine Liste mit den verschiedenen Meilensteinen erstellt und die Aufgaben entsprechend verteilt.
+Um das IOT Hackathon Projekt erfolgreich durchzuführen, wurde erstmal eine Liste mit den verschiedenen Meilensteinen erstellt und die Aufgaben entsprechend verteilt.
 Die 3 Team Mitglieder haben sich in alle Aufgaben Teil gegenseitig unterstützt und anhand die jeweiligen Feedback das Projekt erfolgreich abgeschlossen. 
 Das Projekt wurde in 3 Großen Aufgaben verteilt: 
 
