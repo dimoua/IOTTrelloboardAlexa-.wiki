@@ -35,39 +35,4 @@ Unter das Kundensegment wird der Kunden Aufgabe und die Probleme der Kunde löse
 Value Proposition
 
 <img width="414" alt="Value Proposition" src="https://user-images.githubusercontent.com/62958158/85233584-cf112700-b407-11ea-925a-6641f8c88f78.PNG"> 
-#####################################################################################################################
-diese Teil muss in der Modell hinzugefügt werden. 
-Gains:
-. zentrale Trello Task Liste und online erreichbar
-. keine Manuellen Prozesse mehr erforderlich 
-. Benutzerfreundliche Anpassung oder Abfrage der Task Liste 
-. Gemeinschaftliche Liste(synchrone Bearbeitung ) 
 
-Pains:
-.Zeit Verschwendung durch die doppelt oder nicht Erledigung der Arbeit.
-.Demotivation von Studenten wenn die Arbeit nicht erledigt wurde
-.Gestresst da keine Überblick über die Arbeit gibt.
-
-Customer Jobs:
-.Aufgabe aufschreiben 
-.Aufgabe entsprechend verteilen
-.Projekt vollständig durchführen
-.Aufgabe Status schreiben
-
-**Die Frage daraus ist wie kann am besten die Aufgabe im Team verteilt werden und eine komfortable Status Überblick verschaffen.**
-
-Value Proposition
-Gain Creator
-.Zugriff auf verschiedenen IOT Geräte
-.Befehl über Sprache Steuerung möglich
-.Komprimierte Information Darstellung
-
-Pains-Relievers
-.kein manuellen Aufschreiben der Liste.
-.Zentraler Task Liste 
-.Wiedergabe und Anpassung über Sprachsteuerung
- 
-Product und Services
-.Amazon Echo 
-.Automatisierung von Task Prozess Liste Aufteilung
-.Smartphone App
