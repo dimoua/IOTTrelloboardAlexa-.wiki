@@ -22,7 +22,7 @@ Das Projekt wurde in 4 Großen Aufgaben verteilt:
 
 Arnaud Kamlo und Eric Manjone haben sich sowohl um die Frontend als auch um die Backend Entwicklung gekümmert. Sie haben sich auseinander mit dem Zusammenspiel zwischen dem Benutzer, Amazon Echo und das Trello Board gesetzt, die Implementierung von API call from Lambda to Google Services.
 
-Martine Tsafack hat die administrativen Tätigkeiten übernommen. Hierbei ging es vor allem um die Dokumentation und die Projekt Leitung, die Erstellung eines Erklärungsvideos. Neben die Administrativen Tätigkeiten, dürfte Sie auch bei der Test Durchführung der Entwicklungsprozess unterstützen.
+Martine Tsafack hat die administrativen Tätigkeiten und das Software Testing übernommen. Hierbei ging es vor allem um die gesamte Dokumentation des Projektes, die Projekt Leitung und die Erstellung eines Erklär-Videos. Neben die Administrativen Tätigkeiten, dürfte Sie auch bei der Test Durchführung der Entwicklungsprozess unterstützen.
 
 Aufgabe Liste
 
@@ -33,7 +33,8 @@ Aufgabe Liste
 - Implementierung der API call von Trello zu lambda.
 - Data Model aufsetzen (Fragen zu alexa und new data types definieren, Lesen und handling von request parameters)
 - Dokumentation (Erstellung von MVP, Value Proposition Canvas, Embbedded Konzept und IOT Konzepte Beschreibung)
-- Erklärvideo Erstellung.
+- Erklär-video Erstellung.
+- Regelmäßig Online Planung und Koordinierung.
 
 4. Das Brainstorming.
 
