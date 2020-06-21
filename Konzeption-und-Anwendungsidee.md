@@ -27,6 +27,7 @@ Das Value Proposition Canvas ist in zwei Bereiche eingeteilt: auf der rechten Se
 
 
 Customer Segment
+
 <img width="397" alt="Customer Segment" src="https://user-images.githubusercontent.com/62958158/85233577-c15ba180-b407-11ea-9ea9-d33b90e95a09.PNG">
 
 Unter das Kundensegment wird der Kunden Aufgabe und die Probleme der Kunde lösen möchte beschrieben 
