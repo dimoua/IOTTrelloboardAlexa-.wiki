@@ -28,15 +28,15 @@ Martine Tsafack hat die administrativen Tätigkeiten und das Software Testing ü
 
 ## **Aufgabe Liste**
 
-- Basics (Ideen Entwurf und Wissenschaftliche Recherche)
-- Setup développement Environnement Auswahl und Einrichtung.
-- Alexa skill dependencies Installierung.
-- AWS CLI Einrichtung für das deployment via commando 
-- Implementierung der API call von Trello zu lambda.
-- Data Model aufsetzen (Fragen zu alexa und new data types definieren, Lesen und handling von request parameters)
-- Dokumentation (Erstellung von MVP, Value Proposition Canvas, Embbedded Konzept und IOT Konzepte Beschreibung)
-- Erklär-video Erstellung.
-- Regelmäßig Online Meeting Planung und Koordinierung.
+     Basics (Ideen Entwurf und Wissenschaftliche Recherche).
+     Setup développement Environnement Auswahl und Einrichtung.
+     Alexa skill dependencies Installierung.
+     AWS CLI Einrichtung für das deployment via commando.
+     Implementierung der API call von Trello zu lambda.
+     Data Model aufsetzen (Fragen zu alexa und new data types definieren, Lesen und handling von request parameters).
+     Dokumentation (Erstellung von MVP, Value Proposition Canvas, Embbedded Konzept und IOT Konzepte Beschreibung).
+     Erklär-video Erstellung.
+     Regelmäßig Online Meeting Planung und Koordinierung.
 
 ## **Das Brainstorming.**
 
