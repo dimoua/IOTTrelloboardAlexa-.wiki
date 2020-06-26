@@ -70,5 +70,7 @@ Hier wird beschrieben die Art und Weise mit denen die  Produkte und Dienstleistu
 
 Hier wird genau beschrieben die Art und Weise die Produkte und Dienstleitung dem Kunde nützlich ist.
 
+Folgende Grafik beschreibt das Value Proposition anhand unserer Aufgabestellung:
+
 <img width="414" alt="Value Proposition" src="https://user-images.githubusercontent.com/62958158/85233584-cf112700-b407-11ea-925a-6641f8c88f78.PNG"> 
 
