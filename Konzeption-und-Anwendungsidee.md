@@ -5,7 +5,7 @@ An der Hochschule Reutlingen, ist der Studiengang ‚Services Computing als Beru
 Diese Situation führt dazu, dass jeder Kurs Teilnehmer bzw. Gruppen Mitglieder seine eigenen Notizen in Bezug auf Aufgaben, die zu erledigen sind, durchführt und am Ende des Tages sind die Informationen in Bezug auf diese Aufgabe Aufteilung/ Abgabe Datum und deren verantwortlicher Inkonsistenz und manchmal auch nicht mehr Aktuell.
 Das hat zufolge, dass die Gruppen Arbeit zwischen Studenten nicht immer funktioniert da manche Aufgabe doppelt, zum Teil oder gar nicht durchgeführt werden. Die Zusammen Arbeit Klima im Team und die Ergebnis Noten werden einfach schlecht. Studenten werden Traurig, unmotiviert und könnten daraus auch die Entscheidung treffen das Studium abzubrechen. 
 
-5.	**Service Beschreibung **
+5.	**Service Beschreibung**
 
 Die Service Idee beschäftigt sich mit dem automatischen Einlegen bzw Entfernen von Task in der Trello Board im Form vom Listen mit verschiedene Bearbeitungsstatus, welche über Alexa sprachlich aufgerufen, eingetragen und wiedergeben werden kann. 
 Dies erspart dem Anwender bzw. die Berufsbegleitenden Studenten der HHZ die Zeit da die Tasks, das Abgabe Datum, die Status und der jeweiligen Verantwortlicher nicht mehr manuell geschrieben werden soll.Das Programm verwaltet die Information Zentral, die von alle Gruppen Mitgliedern online sichtbar und zeitnah aktualisierbar sind.
