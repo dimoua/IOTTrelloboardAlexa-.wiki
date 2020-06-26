@@ -7,14 +7,11 @@ Dieser IOT Prinzip bezieht sich auf der Tatsache, dass die Technologie im Hinter
 ### **Manueller Vorrang („manual override“)**
 
 Unter dem manueller Vorrang versteht man, dass die Intervention des Anwenders zu eine automatische Überschreibung den Einstellungen führen kann.
-Es muss vom System erkannt und zugelassen werden.Bei der Amazon Echo kann über einen Kopf die Sprachsteuerung gänzlich abgeschaltet werden. Diese Abschaltung wirkt direkt auf die sieben eingebote Mikrofoneohne weitere herstellerseitige Eingriffsmöglichkeit.
-
-Über einen Knopf kann die Sprachsteuerung auch gänzlich abgeschaltet werden. Dieser wirkt direkt auf die sieben eingebauten Mikrofone, d. h. ohne weitere herstellerseitige Eingriffsmöglichkeit. Eine derart abgeschaltete Sprachübertragung wird über rote Leuchten signalisiert.
+Es muss vom System erkannt und zugelassen werden.Bei der Amazon Echo kann über einen Kopf die Sprachsteuerung gänzlich abgeschaltet werden. Diese Abschaltung wirkt direkt auf die sieben eingebaute Mikrofone ohne weitere Hersteller seitige Eingriffsmöglichkeit.
 
 ### **Rückkopplung: (Feedback)**
-• Unsichtbarkeit darf nicht so weit gehen, daß Systemzustände nicht
-mehr nachvollziehbar sind
-• Balance Akt: unsichtbare Technologie vs. Nachvollziehbarkeit des Sysmtemverhaltens
+
+Unter der Rückkopplung muss der Systemzustände berücksichtigt werdend d.h. die Unsichtbarkeit darf nicht soweit gehen, dass es nicht mehr nachvollziehbar ist. Eine Balance zwischen unsichtbare Technologie und die Nachvollziehbarkeit des Systemverhaltens muss weiterhin bestehen. 
 
 
 
