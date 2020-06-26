@@ -17,6 +17,9 @@ Es muss vom System erkannt und zugelassen werden.Bei der Amazon Echo kann über 
 
 Unter der Rückkopplung muss der Systemzustände berücksichtigt werden d.h. die Unsichtbarkeit darf nicht soweit gehen, dass es nicht mehr nachvollziehbar ist. Eine Balance zwischen unsichtbare Technologie und die Nachvollziehbarkeit des Systemverhaltens muss weiterhin bestehen. Amazon Echo wird immer im Dialog Modus gestellt. Das bedeutet, dass der User eine Anfrage an das Gerät stellt, das Gerät bearbeitet die Anfrage wie Z.b eine neue Aufgabe in der Trello Board Liste einzutragen und gibt die entsprechende Antwort zurück.
 
+## **Medienbrüche**
+
+### **Das Fleischformel**
 
 4.1 IOT KOMMUNIKATION
 Fügen Sie eine Skizze mit den involvierten Netzwerken und Gateways ein.
