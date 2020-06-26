@@ -1,8 +1,12 @@
-## **Entwurfsprinzipien**
+## ** Design Prinzipien**
+
+Unter der Design Prinzipien muss sichergestellt werden, dass die existierende Protokolle bzw. Verhalten auf Computersysteme transferiert werden soll, die Technologie soll auf der selbe Art und Weise wie ein Benutzer interagieren und die Hintergrund Prozesse automatisiert.
+
+Im folgenden werden drei Prinzipien in Bezug auf unserer Produkt dargestellt und validiert
  
 ### **Unsichtbarkeit („invisibility“)**
 
-Dieser IOT Prinzip bezieht sich auf der Tatsache, dass die Technologie im Hintergrund arbeitet. Der Einsatz von zusätzliche separate Technologien zum Objekt wie z.B. ein Separate Gui wird nicht vorgesehen.Die eingesetzte Technologie und Infrastruktur bei Amazo Echo ist unsichtbar. Somit wird nicht den Eindrück bei dem End User erweckt, dass andere Komponenten für die Services Abfrage ins spielt kommen. 
+Dieser IOT Prinzip bezieht sich auf der Tatsache, dass die Technologie im Hintergrund arbeitet. Der Einsatz von zusätzliche separate Technologien zum Objekt wie z.B. ein Separate Gui wird nicht vorgesehen.Die eingesetzte Technologie und Infrastruktur bei Amazo Echo ist unsichtbar. Somit wird nicht den Eindrück bei dem End User erweckt, dass andere Komponenten für die Services Abfrage ins spielt kommen. Bezüglich unserer Produkt wird Zum Beispiel eine Aufgabe auf der Trello Board nach Anfrage auf erledigt gesetzt ohne dass der User der Validierung Vorgang der Anfrage merkt.
 
 ### **Manueller Vorrang („manual override“)**
 
@@ -11,9 +15,7 @@ Es muss vom System erkannt und zugelassen werden.Bei der Amazon Echo kann über 
 
 ### **Rückkopplung: (Feedback)**
 
-Unter der Rückkopplung muss der Systemzustände berücksichtigt werden d.h. die Unsichtbarkeit darf nicht soweit gehen, dass es nicht mehr nachvollziehbar ist. Eine Balance zwischen unsichtbare Technologie und die Nachvollziehbarkeit des Systemverhaltens muss weiterhin bestehen. Amazon Echo wird immer im Dialog Modus gestellt. Das bedeutet, dass der User eine Anfrage an das Gerät stellt, das Gerät bearbeitet die Anfrage und gibt die entsprechende Antwort zurück.
-
-
+Unter der Rückkopplung muss der Systemzustände berücksichtigt werden d.h. die Unsichtbarkeit darf nicht soweit gehen, dass es nicht mehr nachvollziehbar ist. Eine Balance zwischen unsichtbare Technologie und die Nachvollziehbarkeit des Systemverhaltens muss weiterhin bestehen. Amazon Echo wird immer im Dialog Modus gestellt. Das bedeutet, dass der User eine Anfrage an das Gerät stellt, das Gerät bearbeitet die Anfrage wie Z.b eine neue Aufgabe in der Trello Board Liste einzutragen und gibt die entsprechende Antwort zurück.
 
 
 4.1 IOT KOMMUNIKATION
