@@ -1,3 +1,22 @@
+## **Entwurfsprinzipien**
+ 
+### **Unsichtbarkeit („invisibility“)**
+Dieser IOT Prinzip bezieht sich auf der Tatsache, dass die Technologie im Hintergrund arbeitet. Die Verwendung von zusätzliche separate Technologie zum Objekt wie z.B. ein Separate Gui wird nicht vorgesehen.
+
+Benutzer verwendet Technologie nicht separat / nicht
+zusätzlich zum Objekt
+• Keine separate GUI
+### **Manueller Vorrang („manual override“)**
+• Intervention des Anwenders überschreibt automatische Einstellungen
+• Manueller Vorrang muss vom System erkannt und akzeptiert werden
+### **Rückkopplung: (Feedback)**
+• Unsichtbarkeit darf nicht so weit gehen, daß Systemzustände nicht
+mehr nachvollziehbar sind
+• Balance Akt: unsichtbare Technologie vs. Nachvollziehbarkeit des Sysmtemverhaltens
+
+
+
+
 4.1 IOT KOMMUNIKATION
 Fügen Sie eine Skizze mit den involvierten Netzwerken und Gateways ein.
 
