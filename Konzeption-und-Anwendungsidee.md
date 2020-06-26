@@ -1,18 +1,18 @@
-4. Anwendungsfall
+4. **Anwendungsfall**
 
 An der Hochschule Reutlingen, ist der Studiengang ‚Services Computing als Berufsbegleitender Studiengang angeboten und durch die Corona Krise müssen alle Vorlesungen dieses Semester online erfolgen. Das physische Treffen von Studenten für Gruppen Arbeit ist zurzeit unmöglich.
  
 Diese Situation führt dazu, dass jeder Kurs Teilnehmer bzw. Gruppen Mitglieder seine eigenen Notizen in Bezug auf Aufgaben, die zu erledigen sind, durchführt und am Ende des Tages sind die Informationen in Bezug auf diese Aufgabe Aufteilung/ Abgabe Datum und deren verantwortlicher Inkonsistenz und manchmal auch nicht mehr Aktuell.
 Das hat zufolge, dass die Gruppen Arbeit zwischen Studenten nicht immer funktioniert da manche Aufgabe doppelt, zum Teil oder gar nicht durchgeführt werden. Die Zusammen Arbeit Klima im Team und die Ergebnis Noten werden einfach schlecht. Studenten werden Traurig, unmotiviert und könnten daraus auch die Entscheidung treffen das Studium abzubrechen. 
 
-5.	Service Beschreibung 
+5.	**Service Beschreibung **
 
 Die Service Idee beschäftigt sich mit dem automatischen Einlegen bzw Entfernen von Task in der Trello Board im Form vom Listen mit verschiedene Bearbeitungsstatus, welche über Alexa sprachlich aufgerufen, eingetragen und wiedergeben werden kann. 
 Dies erspart dem Anwender bzw. die Berufsbegleitenden Studenten der HHZ die Zeit da die Tasks, das Abgabe Datum, die Status und der jeweiligen Verantwortlicher nicht mehr manuell geschrieben werden soll.Das Programm verwaltet die Information Zentral, die von alle Gruppen Mitgliedern online sichtbar und zeitnah aktualisierbar sind.
 Somit werden Daten Inkonsistenz vermieden sowie die Zusammenarbeit im Team besser organisiert. Eine klare Übersicht über die Aufgabe Aufteilung im Team wird verschaffen. 
 Es führt auch zu ein besseren Projekt Ergebnis und Studenten Zufriedenheit.
 
-6.  Minimum Viable Product (MVP)
+6.  **Minimum Viable Product (MVP)**
 
 Das MVP beschreibt das zu erreichende Produkt mit den minimalen Anforderungen und Eigenschaften. Unsere minimalen Anforderungen an das Produkt werden mit folgendem Scenario beschrieben:
 Alexa soll einen Trello Board öffnen. Durch einen sprachliche Befehl, wird eine INSERT-Methode aufgerufen und einen Eintrag in der Trello Board Liste als Task erstellt. Dadurch wird dieser Task in der Trello Board geschrieben.Nachdem dieser Task auf den Trello Board geschrieben wurde, wird der Vorgang durch Alexa betätigt.
@@ -20,15 +20,15 @@ Weiterhin soll es möglich sein , Task aus der Trello Board Liste zu entfernen, 
 
 
 
-7.	Value Proposition Canvas.
+7.	**Value Proposition Canvas.**
 
 Das Value Proposition Canvas von Ostenwalder wurde in dieses Projekt eingesetzt um die Bedürfnisse der Nutzer zu identifizieren und die entsprechende Lösung vorzuschlagen um seine Schmerzen zu linden.
 Das Value Proposition Canvas ist in zwei Bereiche eingeteilt: auf der rechten Seite wird das Kundensegment ausgewählt und auf der linken Seite wird die Value Proposition gegenüber detailliert dargestellt. 
 
 
-Customer Segment
+**Customer Segment**
 
-Unter der Customer Segment versteht man welche Aufgaben der Kunde in sein Alltag erledigen muss und wie das vorgeschlagenen Produkt dabei ihm unsterstützen kann.
+Unter der Customer Segment versteht man welche Aufgaben der Kunde in sein Alltag erledigen muss und wie das vorgeschlagenen Produkt dabei ihm unterstützen kann.
 
 Das Customer Segment ist in drei Felder unterteilt:
 
@@ -44,15 +44,31 @@ Unter der Pains, versteht man die Probleme bzw. die Unannehmlichkeiten vor denen
 
 Unter diesem Feld, wird beschrieben der Mehrwert bzw. der Gewinn welche der Kunde mit dem Nutzen des Produktes erzielen kann.
 
-Folgende Grafik beschreibt das Customer Segment anhand unserer Aufgabe Stellung
+Folgende Grafik beschreibt das Customer Segment anhand unserer Aufgabestellung:
 
 <img width="397" alt="Customer Segment" src="https://user-images.githubusercontent.com/62958158/85233577-c15ba180-b407-11ea-9ea9-d33b90e95a09.PNG">            
 
-Die Frage die sich aus das Customer Segment herausstellt, ist **wie kann am besten die Aufgabe im Team verteilt werden und eine komfortable Status Überblick verschaffen**?
+Aus unserer Aufgabe Stellung, stellt sich die Frage **wie kann am besten die Aufgabe im Team verteilt werden und eine komfortable Aufgabe Status Überblick verschaffen** heraus?
 
-Unter das Kundensegment wird der Kunden Aufgabe und die Probleme der Kunde lösen möchte beschrieben 
 
-Value Proposition
+
+**Value Proposition**
+
+Nach der Darstellung der Kundenbedürfnisses mit der Hilfe der Customer Segment, zieht man mit der Value Proposition das Wertversprechen des Produktes in Erwägung.
+
+Auch hier ist das Value Proposition in 3 Felder unterteilt:
+
+**Produkte und Services**
+
+Unter dieses wird die Produkte und Services, die der Kunde Grundbedürfnisse befriedigen kann dargestellt.
+
+**Pains Relievers**
+
+Hier wird beschrieben die Art und Weise mit denen die  Produkte und Dienstleistungen die Probleme der Kunde lösen kann.
+
+**Gains Creator**
+
+Hier wird genau beschrieben die Art und Weise die Produkte und Dienstleitung dem Kunde nützlich ist.
 
 <img width="414" alt="Value Proposition" src="https://user-images.githubusercontent.com/62958158/85233584-cf112700-b407-11ea-925a-6641f8c88f78.PNG"> 
 
