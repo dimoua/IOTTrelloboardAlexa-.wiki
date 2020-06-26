@@ -23,8 +23,9 @@ Weiterhin soll es möglich sein , Task aus der Trello Board Liste zu entfernen, 
 7.	**Value Proposition Canvas.**
 
 Das Value Proposition Canvas von Ostenwalder wurde in dieses Projekt eingesetzt um die Bedürfnisse der Nutzer zu identifizieren und die entsprechende Lösung vorzuschlagen um seine Schmerzen zu linden.
-Das Value Proposition Canvas ist in zwei Bereiche eingeteilt: auf der rechten Seite wird das Kundensegment ausgewählt und auf der linken Seite wird die Value Proposition gegenüber detailliert dargestellt. 
+Das Value Proposition Canvas ist in zwei Bereiche eingeteilt: auf der rechten Seite wird das Kundensegment ausgewählt und auf der linken Seite wird die Value Proposition gegenüber detailliert dargestellt.
 
+![2020_06_26_11_15_34_Value_Proposition_Canvas_Helferlein_für_dein_Businessmodell](https://user-images.githubusercontent.com/62958158/85841641-b0f84d80-b79e-11ea-8166-8c1c7f09e4e0.png)
 
 **Customer Segment**
 
