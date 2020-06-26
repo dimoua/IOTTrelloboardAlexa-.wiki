@@ -21,6 +21,14 @@ Unter der Rückkopplung muss der Systemzustände berücksichtigt werden d.h. die
 
 ### **Das Fleischformel**
 
+Laut E Fleisch können die Logik von IOT Geschäftsmodellen als Hybride Lösungen physischer Produkte und digitaler Services betrachtet werden.
+
+Die folgende Abbild zeigt wie das Formel für unsere Produkt dargestellt werden kann.
+
+![2020_06_26_17_32_27_Lautsprecher docx_Word](https://user-images.githubusercontent.com/62958158/85874594-2847d480-b7d3-11ea-9225-9ba3f517f22c.png)
+
+
+
 4.1 IOT KOMMUNIKATION
 Fügen Sie eine Skizze mit den involvierten Netzwerken und Gateways ein.
 
