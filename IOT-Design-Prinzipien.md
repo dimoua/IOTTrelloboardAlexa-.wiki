@@ -1,14 +1,16 @@
 ## **Entwurfsprinzipien**
  
 ### **Unsichtbarkeit („invisibility“)**
-Dieser IOT Prinzip bezieht sich auf der Tatsache, dass die Technologie im Hintergrund arbeitet. Die Verwendung von zusätzliche separate Technologie zum Objekt wie z.B. ein Separate Gui wird nicht vorgesehen.
 
-Benutzer verwendet Technologie nicht separat / nicht
-zusätzlich zum Objekt
-• Keine separate GUI
+Dieser IOT Prinzip bezieht sich auf der Tatsache, dass die Technologie im Hintergrund arbeitet. Der Einsatz von zusätzliche separate Technologien zum Objekt wie z.B. ein Separate Gui wird nicht vorgesehen.Die eingesetzte Technologie und Infrastruktur bei Amazo Echo ist unsichtbar. Somit wird nicht den Eindrück bei dem End User erweckt, dass andere Komponenten für die Services Abfrage ins spielt kommen. 
+
 ### **Manueller Vorrang („manual override“)**
-• Intervention des Anwenders überschreibt automatische Einstellungen
-• Manueller Vorrang muss vom System erkannt und akzeptiert werden
+
+Unter dem manueller Vorrang versteht man, dass die Intervention des Anwenders zu eine automatische Überschreibung den Einstellungen führen kann.
+Es muss vom System erkannt und zugelassen werden.Bei der Amazon Echo kann über einen Kopf die Sprachsteuerung gänzlich abgeschaltet werden. Diese Abschaltung wirkt direkt auf die sieben eingebote Mikrofoneohne weitere herstellerseitige Eingriffsmöglichkeit.
+
+Über einen Knopf kann die Sprachsteuerung auch gänzlich abgeschaltet werden. Dieser wirkt direkt auf die sieben eingebauten Mikrofone, d. h. ohne weitere herstellerseitige Eingriffsmöglichkeit. Eine derart abgeschaltete Sprachübertragung wird über rote Leuchten signalisiert.
+
 ### **Rückkopplung: (Feedback)**
 • Unsichtbarkeit darf nicht so weit gehen, daß Systemzustände nicht
 mehr nachvollziehbar sind
