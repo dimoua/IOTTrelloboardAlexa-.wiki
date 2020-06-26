@@ -9,3 +9,5 @@ https://relax.reutlingen-university.de/pluginfile.php/461359/mod_resource/conten
 https://www.iot-lab.ch/wp-content/uploads/2014/11/EN_Bosch-Lab-White-Paper-GM-im-IOT-1_3.pdf
 
 https://relax.reutlingen-university.de/pluginfile.php/461362/mod_resource/content/6/06_IoT_Aufgabe4_BusinessModels.pdf
+
+https://www.itwissen.info/Medienbruch-media-disruption.html
