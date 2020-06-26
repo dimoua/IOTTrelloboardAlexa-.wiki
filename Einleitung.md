@@ -1,24 +1,24 @@
 
-**1. Ausgangpunkte**
+## **Ausgangpunkte**
 
 Das Projekt „IOT Task Board Erstellung anhand natürliches Sprachliches Interaktion mit Alexa“ entstand im Rahmen des Wahlfachs “Internet of Things“ für der Master-Studiengang „Services Computing“ am Herman-Hollerith-Zentrum in Böblingen. Das Ziel ist es während des eintägigen Hackathon Tages, das theoretischen Wissen über die embedded Systeme, die IOT Konzepte in der Praxis umzusetzen um die Medienbrüche in unserer Alltags Routine zu vermindern. In unserem Fall wird einen Ansatz und Prototypische Implementation für die sprachliche Interaktion mit Prozesse entworfen. Dies wird die Studenten Unterstützung während der Online und Fern Studium bei der Bekanntgabe von To Do Liste, deren Bearbeitungsstatus und die dazugehörigen Verantwortlicher. Daraus werden Aufgaben angekündigt/geändert und gleich sichtbar für alle Studenten.
 
-**2. Teilnehmer**
+## **Teilnehmer**
 
-Arnaud Kamlo 
-Eric Manjone
-Martine Tsafack 
+     Arnaud Kamlo 
+     Eric Manjone
+     Martine Tsafack 
 
-**3. Projektverantwortlichkeit**
+## **Projektverantwortlichkeit**
 
 Um das IOT Hackathon Projekt erfolgreich durchzuführen, wurde erstmal eine Liste mit den verschiedenen Meilensteinen erstellt und die Aufgaben entsprechend verteilt.
 Die 3 Team Mitglieder haben sich in alle Aufgaben Teil gegenseitig unterstützt und anhand die jeweiligen Feedback das Projekt erfolgreich abgeschlossen. 
 Das Projekt wurde in 4 Großen Aufgaben verteilt: 
 
-          Die Frontend Entwicklung
-          Die Backend Entwicklung
-          Der Software Test
-          Die Administrativen Tätigkeiten
+      Die Frontend Entwicklung
+      Die Backend Entwicklung
+      Der Software Test
+      Die Administrativen Tätigkeiten
 
 
 
@@ -26,7 +26,7 @@ Arnaud Kamlo und Eric Manjone haben sich sowohl um die Frontend als auch um die 
 
 Martine Tsafack hat die administrativen Tätigkeiten und das Software Testing übernommen. Hierbei ging es vor allem um die gesamte Dokumentation des Projektes, die Projekt Leitung und die Erstellung eines Erklär-Videos. Neben die Administrativen Tätigkeiten, dürfte Sie auch bei der Test Durchführung der Entwicklungsprozess unterstützen.
 
-**Aufgabe Liste**
+## **Aufgabe Liste**
 
 - Basics (Ideen Entwurf und Wissenschaftliche Recherche)
 - Setup développement Environnement Auswahl und Einrichtung.
@@ -38,7 +38,7 @@ Martine Tsafack hat die administrativen Tätigkeiten und das Software Testing ü
 - Erklär-video Erstellung.
 - Regelmäßig Online Meeting Planung und Koordinierung.
 
-**4. Das Brainstorming.**
+## **Das Brainstorming.**
 
 Nachdem ersten beiden IOT Vorlesungen, die wir absolviert haben, ging es darum die erworbenen Kenntnissen in der Praxis umzusetzen. Dafür haben wir uns am Ende der letzten Vorlesung in einer Gruppen von drei Personen zusammengeschlossen und uns für das Projekt 'IOT Task Board Erstellung anhand natürliches Sprachliches Interaktion mit Alexa' entschieden.
 
