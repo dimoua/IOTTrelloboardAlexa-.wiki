@@ -1,4 +1,4 @@
-4. **Anwendungsfall**
+ 4. **Anwendungsfall**
 
 An der Hochschule Reutlingen, ist der Studiengang ‚Services Computing als Berufsbegleitender Studiengang angeboten und durch die Corona Krise müssen alle Vorlesungen dieses Semester online erfolgen. Das physische Treffen von Studenten für Gruppen Arbeit ist zurzeit unmöglich.
  
