@@ -1,3 +1,7 @@
+IOT Kommunikation bei Amazon Echo
+
+
+
 ## **Design Prinzipien**
 
 Unter der Design Prinzipien muss sichergestellt werden, dass die existierende Protokolle bzw. Verhalten auf Computersysteme transferiert werden soll, die Technologie soll auf der selbe Art und Weise wie ein Benutzer interagieren und die Hintergrund Prozesse automatisiert.
