@@ -28,6 +28,24 @@ Das Value Proposition Canvas ist in zwei Bereiche eingeteilt: auf der rechten Se
 
 Customer Segment
 
+Unter der Customer Segment versteht man welche Aufgaben der Kunde in sein Alltag erledigen muss und wie das vorgeschlagenen Produkt dabei ihm unsterstützen kann.
+
+Das Customer Segment ist in drei Felder unterteilt:
+
+**Customer Jobs**
+
+Unter der Customer Jobs, werden die Aufgabe der Kunde beschrieben um herauszufinden welche Bedürfnisse der Kunde befriedigen möchte bzw. welche Ziel er mit diesen Aufgaben erreichen möchte. Die Aufgabe können Funktionalen, sozialen oder emotionales Aufgabe sein.
+
+**Pains**
+
+Unter der Pains, versteht man die Probleme bzw. die Unannehmlichkeiten vor denen der Kunde steht bei der Erledigung seiner Aufgabe.
+
+**Gains**
+
+Unter diesem Feld, wird beschrieben der Mehrwert bzw. der Gewinn welche der Kunde mit dem Nutzen des Produktes erzielen kann.
+
+Folgende Grafik beschreibt das Customer Segment anhand unserer Aufgabe Stellung
+
 <img width="397" alt="Customer Segment" src="https://user-images.githubusercontent.com/62958158/85233577-c15ba180-b407-11ea-9ea9-d33b90e95a09.PNG">            
 
 Die Frage die sich aus das Customer Segment herausstellt, ist **wie kann am besten die Aufgabe im Team verteilt werden und eine komfortable Status Überblick verschaffen**?
