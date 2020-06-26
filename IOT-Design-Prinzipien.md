@@ -29,6 +29,11 @@ Die folgende Abbild zeigt wie das Formel für unsere Produkt dargestellt werden 
 
 
 
+
+Während Online Gruppen Arbeit werden viele Informationen ausgestaucht. Diese Informationen werden per Sprache, per Email, auf Papier oder als elektronische Datei übermittelt. Es kommt aber immer mal wieder vor dass die Informationen die über Sprache ausgetauscht werden, müssen noch per Email oder in Papier Form erfasst werden. Diese Schritte repräsentiert ein Medienbrüche, die durch unsere Anwendung vermindern wird.
+Durch unserer Anwendung, werden sprachgesteuert Befehl an Alexa über das Amazon ECHO übergeben wie z.B Beispiel  die zu erledigend Aufgabe aus der Trello Board zu Listen, die Anfrage wird verarbeitet indem alle Information aus der Trello Board Liste ausgelesen werden und als Antwort an der End User übergeben.
+Mit der oben beschriebene Scenario wird hier keine Manuelle Eingriff des End User damit er an den benötigten Information herankommt.
+
 4.1 IOT KOMMUNIKATION
 Fügen Sie eine Skizze mit den involvierten Netzwerken und Gateways ein.
 
