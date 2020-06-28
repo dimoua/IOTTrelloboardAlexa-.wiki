@@ -18,3 +18,5 @@ Vor der Hackerthon, wurde die organisatorische Themen, Daten Austausch und Meeti
 
 ## **Dropbox**
 Vor der Hackerthon Tag, wurde ein Dropbox-Ordner für die einzelnen Mitglieder angelegt. Der Hauptfunktion der Dropbox Ordner war die Ablage von Quellen, das Forschungsergebnisse für den Wissen Aufbau und Kontrolle.
+
+![2020_06_29_01_27_35_Tools_zur_Projektunterstützung_IoT_Hackathon](https://user-images.githubusercontent.com/62958158/85961256-9ba33f00-b9a9-11ea-93ac-1b1bc8c98f2d.png)
