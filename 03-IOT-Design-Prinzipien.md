@@ -1,8 +1,6 @@
 ## **IOT Kommunikation bei Amazon Echo**
 
-Bei Alexa besteht weniger Möglichkeiten eigenen Code auszuführen. Aus diesem Grund wird beim Aufruf eines Skills die Ausführung auf AWS Lambda per Funktionsaufruf gestartet. AWS Lambda kann über der REST API Funktionen auf dem Web basierte Online Trello Tool aufrufen 
-
- zugreifen und über der Jeweiligen eine POST, GET Methode der Befehl Ausführung und die entsprechende Rückmeldung über der REST API   
+Bei Alexa besteht weniger Möglichkeiten eigenen Code auszuführen. Aus diesem Grund wird beim Aufruf eines Skills die Ausführung auf AWS Lambda per Funktionsaufruf gestartet. AWS Lambda kann über der REST API Funktionen auf dem Web basierte Online Trello Tool aufrufen und über der POST bzw. GET Methode der Befehl Ausführung und die entsprechende Rückmeldung über der REST API an dem Student wiedergeben. 
 
 
 ![WhatsApp Image 2020-06-09 at 14 11 13](https://user-images.githubusercontent.com/62958158/85234341-fdddcc00-b40c-11ea-968e-ba7dd9a199a9.jpeg)
@@ -29,6 +27,8 @@ Es muss vom System erkannt und zugelassen werden.Bei der Amazon Echo kann über 
 Unter der Rückkopplung muss der Systemzustände berücksichtigt werden d.h. die Unsichtbarkeit darf nicht soweit gehen, dass es nicht mehr nachvollziehbar ist. Eine Balance zwischen unsichtbare Technologie und die Nachvollziehbarkeit des Systemverhaltens muss weiterhin bestehen. Amazon Echo wird immer im Dialog Modus gestellt. Das bedeutet, dass der User eine Anfrage an das Gerät stellt, das Gerät bearbeitet die Anfrage wie Z.b eine neue Aufgabe in der Trello Board Liste einzutragen und gibt die entsprechende Antwort zurück.
 
 ## **Medienbrüche**
+Die Medienbrüche entstehen wenn man bei der Verarbeitung den Daten von digitalen in die physikalische Welt wechselt. Das könnte unten anderem in unserem Fall sein wenn z.B. Studenten Reports, Task und deren Status manuell einzutippen müssen. Das führt zu Zeit Verschwendung.
+Dieser Medienbrüche verlangsamen Verarbeitungsprozesse für Information und Inhalte. Die Information Qualität wird dabei vermindern und die Übermittlung könnte sogar zu Fehler führen.
 
 ### **Das Fleischformel**
 
