@@ -44,26 +44,5 @@ Die folgende Abbild zeigt wie das Formel für unsere Produkt dargestellt werden 
 Während Online Gruppen Arbeit werden viele Informationen ausgestaucht. Diese Informationen werden per Sprache, per Email, auf Papier oder als elektronische Datei übermittelt. Es kommt aber immer mal wieder vor dass die Informationen die über Sprache ausgetauscht werden, müssen noch per Email oder in Papier Form erfasst werden. Diese Schritte repräsentiert ein Medienbrüche, die durch unsere Anwendung vermindern wird.
 Durch unserer Anwendung, werden sprachgesteuert Befehl an Alexa über das Amazon ECHO übergeben wie z.B Beispiel  die zu erledigend Aufgabe aus der Trello Board zu Listen, die Anfrage wird verarbeitet indem alle Information aus der Trello Board Liste ausgelesen werden und als Antwort an der End User übergeben.
 Mit der oben beschriebene Scenario wird hier keine Manuelle Eingriff des End Users damit er an den benötigten Information herankommt.
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-4.1 IOT KOMMUNIKATION
-Fügen Sie eine Skizze mit den involvierten Netzwerken und Gateways ein.
 
-4.2 LEITFRAGEN DES HACKATHONS
 
-Wie ist die Einbettung von Smart Object Computern in dem Projekt realisiert?
- Erläutern Sie das Konzept der Einbettung allg. und zeigen Sie dann wie dies in Ihrem Projekt
-realisiert ist.
-
-Wie sind IoT Design Prinzipien umgesetzt?
- Diskutieren Sie die Design Prinzipien Unsichtbarkeit, manueller Vorrang, Feedback in Ihrem
-Projekt
-
-Welche Medienbrüche werden durch eingebettete digitale Services gemindert?
-
- Starten Sie mit der Fleisch-Formel
-
- Identifizieren Sie mind. Einen wesentlichen Medienbruch (= das durch Ihre Anwendung zu
-lösende Problem)
-
- Wie wurde der Medienbruch gemindert?
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
