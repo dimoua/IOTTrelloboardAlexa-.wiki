@@ -1,6 +1,6 @@
 ## **IOT Kommunikation bei Amazon Echo**
 
-Bei Alexa besteht weniger Möglichkeiten eigenen Code auszuführen. Aus diesem Grund wird beim Aufruf eines Skills die Ausführung auf AWS Lambda per Funktionsaufruf gestartet. AWS Lambda kann über der REST API Funktionen auf dem Web basierte Online Trello Tool aufrufen und über der POST bzw. GET Methode der Befehl Ausführung und die entsprechende Rückmeldung über der REST API an dem Student wiedergeben. 
+Bei Alexa besteht weniger Möglichkeiten eigenen Code auszuführen. Aus diesem Grund wird beim Aufruf eines Skills die Ausführung auf AWS Lambda per Funktionsaufruf gestartet. AWS Lambda kann über der REST API Funktionen auf dem Web basierte Online Trello Tool aufrufen und über der POST bzw. GET,PUT oder DELETE Methode der Befehl Ausführung und die entsprechende Rückmeldung über der REST API an dem Student wiedergeben. 
 
 
 ![WhatsApp Image 2020-06-09 at 14 11 13](https://user-images.githubusercontent.com/62958158/85234341-fdddcc00-b40c-11ea-968e-ba7dd9a199a9.jpeg)
