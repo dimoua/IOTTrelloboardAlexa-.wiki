@@ -15,3 +15,6 @@ Nach der Bekanntgabe von Projektthemen, wurde zur Kommunikation und Abstimmung d
 ## **Skype**
 
 Vor der Hackerthon, wurde die organisatorische Themen, Daten Austausch und Meeting über Skype durchgeführt. Dadurch konnte das gesamte Team ein Überblick über die Projekt Vorschritte erhalten und die Entwicklungsaufgabe besprechen.
+
+## **Dropbox**
+Vor der Hackerthon Tag, wurde ein Dropbox-Ordner für die einzelnen Mitglieder angelegt. Der Hauptfunktion der Dropbox Ordner war die Ablage von Quellen, das Forschungsergebnisse für den Wissen Aufbau und Kontrolle.
