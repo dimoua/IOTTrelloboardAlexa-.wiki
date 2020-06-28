@@ -40,14 +40,14 @@ Martine Tsafack hat das Software Testing übernommen und die administrativen Tä
 
 ## **Das Brainstorming.**
 
-Nachdem ersten beiden IOT Vorlesungen, die wir absolviert haben, ging es darum die erworbenen Kenntnissen in der Praxis umzusetzen. Dafür haben wir uns am Ende der letzten Vorlesung in einer Gruppen von drei Personen zusammengeschlossen und uns für das Projekt 'IOT Task Board Erstellung anhand natürliches Sprachliches Interaktion mit Alexa' entschieden.
+Nachdem ersten beiden IOT Vorlesungen, die wir absolviert haben, ging es darum die erworbenen Kenntnissen in der Praxis umzusetzen. Dafür haben wir uns am Ende der zweiten Vorlesung in einer Gruppen von drei Personen zusammengeschlossen und uns für das Projekt 'IOT Task Board Liste Erstellung anhand natürliches Sprachliches Interaktion mit Alexa' entschieden.
 
 Da mit der jetzigen Corona Krise Situation, nur Online Vorlesungen angeboten wurden, haben wir uns nachdem letzten Vorlesungstag Online über Skype getroffen und darüber besprochen wie wir am besten die Verantwortlichkeiten untereinander aufteilen.
-Jeder der Gruppen Mitglied hatte somit ein bestimmten Gebiet über denen er eigenes Wissenschaftlichen Recherchen durchführen musste um die Machbarkeit und die Best Practices für die Umsetzung unserer Projektes zu prüfen.
+Jeder der Gruppen Mitglied hatte somit ein bestimmten Gebiet über denen er eigenes Wissenschaftlichen Recherchen durchführen musste um die Machbarkeit und die Beste Anwendungsmöglichkeit  für die Umsetzung unseres Projektes zu prüfen.
 
 Jeder Teilnehmer musste sich mit den Geräte und Skills von Amazon beschäftigen damit es nicht zu einer Unannehmliche Situation vorkommt falls im Notfalls einer Teammitglieder ausfallen würde. 
 
-Außer dem Wissen Aufbau und die Vorbereitung, haben wir uns bereits ein Amazon Account,ein Google Account erstellt damit wir uns in Trello anmelden können und somit sich die administrative Tätigkeiten später zu ersparen. 
+Außer dem Wissen Aufbau und die Vorbereitung, haben wir uns bereits ein Amazon Account,ein Google Account erstellt damit wir uns in Trello anmelden können und somit sich die administrative Tätigkeiten später zu ersparen. Wir haben uns auch entschieden über welche Kommunikation Mittels der Projekt verwaltet wird.
 
 Es wurde ein Amazon Developer Account für die Entwicklung des Frontends eingesetzt und somit den Zugriff auf das Amazon Skills Kit und die entsprechende Developer Console zu ermöglichen.
 Zudem wurde ein Amazon Web Services Account benötigt. Dieser Account wird verwendet um den Code mit Lambda auszuführen. 
