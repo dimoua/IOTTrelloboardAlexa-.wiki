@@ -1,3 +1,5 @@
-https://axel-schroeder.de/trello-nutzen-in-kmu-hilfe-bei-der-einfuehrung/
-
-https://www.cloudcomputing-insider.de/was-ist-eine-rest-api-a-611116/
+## **Amazon Echo**
+## **Alexa Voice Service**
+## **Alexa Skill**
+## **Amazon Web Service (AWS) Lambda**
+## **Trello Board**
