@@ -36,7 +36,7 @@ Laut E Fleisch können die Logik von IOT Geschäftsmodellen als Hybride Lösunge
 
 Die folgende Abbild zeigt wie das Formel für unsere Produkt dargestellt werden kann.
 
-![2020_06_26_17_32_27_Lautsprecher docx_Word](https://user-images.githubusercontent.com/62958158/85874594-2847d480-b7d3-11ea-9225-9ba3f517f22c.png)
+![2020_06_29_11_51_39_Lautsprecher docx_Word](https://user-images.githubusercontent.com/62958158/86011041-80254c00-ba1c-11ea-9af0-77a6b47a5a50.png)
 
 
 
