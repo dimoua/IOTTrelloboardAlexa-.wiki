@@ -10,9 +10,16 @@ Die Sätze, welche Alexa zur Annahme von befehlen akzeptiert, sind noch limitier
 
 Eine zusätzliche Erweiterung des Produktes, wäre die Möglichkeit Bilder oder Auszeichnungen, die für das Meeting wichtiger waren, aufzunehmen und dies auf das Trello Board hochzuladen.
 
+
 ## **Fazit**
-Dank der guten Trello API, Amazon Skills, AWS deployment Dokumentation, war der Aufwand einen funktionierender Entwicklung eines Prototypes ganz überschaubar. Da der Spracheingabe schon vollständig im Echo Gerät behandelt war, müsste man sich nicht darum kümmern.
+Es war ein interessantes und umfangreiches Projekt, welches mit der Hilfe von guten Trello API, Amazon Skills, AWS deployment Dokumentationen vollständig realisierbar war.Der Aufwand einen funktionierender Prototypes Entwicklung war ganz überschaubar im Gegensatz zu was wir uns vorgestellt haben. Da der Spracheingabe schon vollständig im Echo Gerät behandelt wurde und die Darstellung von Board im Trello bereitstand, musste man sich nicht bei der Anwendungsentwicklung darum kümmern.
 
-Folgende Probleme sind bei der test aufgetreten:
+Folgende Probleme sind bei der Testphase aufgetreten:
 
-Bei der Aufruf der Funktion, könnte nicht mehrere Befehl nacheinander gegeben werden. Bei der dritte Befehl hat uns Alexa aufmerksam gemacht dass Sie der Befehl aus Technischer Grunde nicht ausführen konnte. Um das Verhalten umzugehen, haben wir jedes mal bei neuen Befehl erst mit dem Start Befehl 'öffne das Trello Board' angefangen.
+Bei der Aufruf der Funktion, konnte nicht mehrere Befehl nacheinander gegeben werden. Bei der dritte Befehl hat uns Alexa aufmerksam gemacht, dass Sie auf einen internen Fehler gestoßen ist und der Befehl aus Technischer Gründe nicht ausführen konnte. Um das Verhalten umzugehen, haben wir jedes mal bei neuen Befehl erst mit dem Start Befehl 'öffne das Trello Board' angefangen.
+
+Der Ausführung von Befehlen waren "Case Sensitive" d. h. das Programm hat auf groß ein Klein Schreibung geachtet und dies besonders bei der Verschiebung eines Aufgabe von einer Liste zu eine andere. Beim auflisten von Aufgabe kam das Problem nicht vor.
+
+Einige Aufgaben Bezeichnungen oder Abkürzungen hat Alexa nicht oder nur sehr schwer verstanden. Es könnte auch unter anderen an dem Aussprache liegen. An der Stelle besteht noch einen Bedarf in der Richtung Artificial Intelligence wo Alexa so trainiert wird so, dass Sie in der Lage sein genau zu interpretieren was der Anwender gemeint hat.
+
+Da in der Programmierung die Exzeption nicht explizit gehandelt wurde, wusste Alexa nicht in solche Fälle was Sie machen muss wenn ein Befehl zum beispiel nicht vollständig abgeben wurde.
