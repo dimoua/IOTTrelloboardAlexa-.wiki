@@ -21,3 +21,5 @@ https://www.cloudcomputing-insider.de/was-ist-eine-rest-api-a-611116/ (Aufruf 26
 https://developer.amazon.com/de-DE/alexa/alexa-voice-service
 
 https://trello.com/de/guide/trello-101.html
+
+https://docs.aws.amazon.com/de_de/iot/latest/developerguide/what-is-aws-iot.html
