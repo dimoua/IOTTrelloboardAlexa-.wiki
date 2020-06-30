@@ -14,5 +14,9 @@ Diese Modelle unterscheiden sich vor allem mit dem Preis, der Größe und Form. 
 Mit dem Alexa Voice Service kann mithilfe von AVS-APIs, Hardware-Kits, Softwaretools und Dokumentation auf Cloud-basierte Alexa-Funktionen zugegriffen werden. Auf der Anwender Ebene lässt sich der digitale und Sprachassistent durch des Namens "Alexa" anfangen, leicht steuern und dadurch Informationen bzw. Befehle übermittelt.
 
 ## **Alexa Skill**
+
+Alexa Skills können wie App auf einem Smartphone gesehen werden. Der Anwender kann dadurch die Funktionalität wie z.B Wecker stellen sprachlich ausführen lassen.
+Der Funktionsumfang der Amazon Echo Lautsprecher und der auf ihnen installierten Sprachsoftware Alexa kann jederzeit erweitern werden um die Bedürfnisse des Anwenders abzudecken. Damit die Funktionalität erweitern werden, stellt Amazon eine Sammlung von self-Service API#s, Tools, Dokumentationen und Codebeispielen zur Verfügung.
+
 ## **Amazon Web Service (AWS) Lambda**
 ## **Trello Board**
