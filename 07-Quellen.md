@@ -17,3 +17,5 @@ https://de.wikipedia.org/wiki/Medienbruch#:~:text=Medienbr%C3%BCche%20verlangsam
 https://axel-schroeder.de/trello-nutzen-in-kmu-hilfe-bei-der-einfuehrung/ (Aufruf 26.06.2020)
 
 https://www.cloudcomputing-insider.de/was-ist-eine-rest-api-a-611116/ (Aufruf 26.06.2020)
+
+https://developer.amazon.com/de-DE/alexa/alexa-voice-service
