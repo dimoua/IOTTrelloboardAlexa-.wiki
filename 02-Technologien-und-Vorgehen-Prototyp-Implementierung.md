@@ -1,12 +1,18 @@
 ## **Amazon Echo**
 
-Amazon Echo ist einer digitaler Assistent welcher als Lautsprecher mit sieben Mikrofonen und einer aktiven Internetverbindung dient.Er kann viele Fragen beantworten, Musik abspielen und Smart Home steuern.
+Amazon Echo ist einer digitaler Assistent, welcher als Lautsprecher mit sieben Mikrofonen und einer aktiven Internetverbindung dient.Er kann viele Fragen beantworten, Musik abspielen und Smart Home steuern.
 Die Funktionalität der Amazon Echo gehen darüber hinaus, dass er sogar ein google Kalender verwalten kann, der Wecker oder Timer stellen kann und Produkte in einer Einkauf Liste hinzufügen.
 
 Amazon Echo besteht auf verschiedene Modelle: 
 
+![2020_06_30_10_41_43_Echo_Vergleich_Mehr_Durchblick_bei_Amazons_Alexa_Familie_teltarif de_News](https://user-images.githubusercontent.com/62958158/86105016-190ca380-babf-11ea-865c-d39b7bf6b77a.png)
+
+Diese Modelle unterscheiden sich vor allem mit dem Preis, der Größe und Form. Die neuere Modelle sind mit Kamera ausgestattet
 
 ## **Alexa Voice Service**
+
+Mit dem Alexa Voice Service kann mithilfe von AVS-APIs, Hardware-Kits, Softwaretools und Dokumentation auf Cloud-basierte Alexa-Funktionen zugegriffen werden. Auf der Anwender Ebene lässt sich der digitale und Sprachassistent durch des Namens "Alexa" anfangen, leicht steuern und dadurch Informationen bzw. Befehle übermittelt.
+
 ## **Alexa Skill**
 ## **Amazon Web Service (AWS) Lambda**
 ## **Trello Board**
