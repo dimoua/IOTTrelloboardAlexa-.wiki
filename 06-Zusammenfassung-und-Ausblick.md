@@ -6,6 +6,8 @@ Das Löschen eines erledigten Aufgaben aus der Trello Board Liste erfolgt immer 
 
 In der Backend Code wurde im Programm der Trello Board Token fest programmiert damit das Programm sich immer mit der vordefinierten Trello Board verlinkt und die Befehle dort ausführt. Das Programm könnte noch erweitern werden so, dass der Auswahl von Trello Board dynamisch erfolgt damit es von verschiedener Anwender nutzbar wird. 
 
-Die Sätze, welche Alexa zur Annahme von befehlen akzeptiert, sind noch limitiert. Der User muss genau der Satz aussprechen damit Alexa versteht was aufgefordert ist. Deswegen ist aus der Nutzer Seite regelmäßig Nutzung notwendig um Erfahrung zu sammeln. 
+Die Sätze, welche Alexa zur Annahme von befehlen akzeptiert, sind noch limitiert. Der User muss genau der Satz aussprechen damit Alexa versteht was aufgefordert ist. Deswegen ist aus der Nutzer Seite regelmäßig Nutzung notwendig um Erfahrung zu sammeln.
+
+Eine zusätzliche Erweiterung des Produktes, wäre die Möglichkeit Bilder oder Auszeichnungen, die für das Meeting wichtiger waren, aufzunehmen und dies auf das Trello Board hochzuladen.
 
 ## **Fazit**
