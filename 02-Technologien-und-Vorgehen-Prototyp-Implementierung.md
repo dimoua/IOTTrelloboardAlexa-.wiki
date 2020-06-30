@@ -25,5 +25,8 @@ Unter Trello Board versteht man das Kanban basierender Aufgaben-Verwaltungs-Onli
 Boards bestehen aus Listen und Karten. Listen stehen hierbei oft für einen Workflow oder Prozess, während Karten Aufgaben darstellen und in den verschiedenen Listen solange bestehen bleiben, bis sie erledigt sind.
 Das Trello Board sieht so aus:
 
+![2020_06_30_21_49_39_Trello_nutzen_in_KMU_Hilfe_bei_der_Einführung_Unternehmensberatung_Axel_Sch](https://user-images.githubusercontent.com/62958158/86170655-bd243800-bb1b-11ea-823d-a4c6e18b07ca.png)
+
+
 
 ![2020_06_30_21_49_39_Trello_nutzen_in_KMU_Hilfe_bei_der_Einführung_Unternehmensberatung_Axel_Sch](https://user-images.githubusercontent.com/62958158/86170655-bd243800-bb1b-11ea-823d-a4c6e18b07ca.png)
