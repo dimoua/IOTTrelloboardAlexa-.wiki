@@ -16,7 +16,7 @@ Mit dem Alexa Voice Service kann mithilfe von AVS-APIs, Hardware-Kits, Softwaret
 ## **Alexa Skill**
 
 Alexa Skills können wie App auf einem Smartphone gesehen werden. Der Anwender kann dadurch die Funktionalität wie z.B Wecker stellen sprachlich ausführen lassen.
-Der Funktionsumfang der Amazon Echo Lautsprecher und der auf ihnen installierten Sprachsoftware Alexa kann jederzeit erweitern werden um die Bedürfnisse des Anwenders abzudecken. Damit die Funktionalität erweitern werden, stellt Amazon eine Sammlung von self-Service API#s, Tools, Dokumentationen und Codebeispielen zur Verfügung.
+Der Funktionsumfang der Amazon Echo Lautsprecher und der auf ihnen installierten Sprachsoftware Alexa kann jederzeit erweitern werden um die Bedürfnisse des Anwenders abzudecken. Damit die Funktionalität erweitern werden, stellt Amazon eine Sammlung von self-Service API's, Tools, Dokumentationen und Codebeispielen zur Verfügung.
 
 ## **Amazon Web Service (AWS) Lambda**
 ## **Trello Board**
