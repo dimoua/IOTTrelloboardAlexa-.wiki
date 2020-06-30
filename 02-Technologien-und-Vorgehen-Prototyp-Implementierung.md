@@ -19,6 +19,9 @@ Alexa Skills können wie App auf einem Smartphone gesehen werden. Der Anwender k
 Der Funktionsumfang der Amazon Echo Lautsprecher und der auf ihnen installierten Sprachsoftware Alexa kann jederzeit erweitern werden um die Bedürfnisse des Anwenders abzudecken. Damit die Funktionalität erweitern werden, stellt Amazon eine Sammlung von self-Service API's, Tools, Dokumentationen und Codebeispielen zur Verfügung.
 
 ## **Amazon Web Service (AWS) Lambda**
+
+AWS IoT bietet eine sichere, bidirektionale Kommunikation zwischen internetgebundenen Geräten (wie Sensoren, Aktuatoren, eingebetteten Mikro-Controllern oder intelligenten Appliances) und der AWS Cloud. Auf diese Weise können Sie die Telemetriedaten von mehreren Geräten erfassen, speichern und analysieren. Außerdem können Sie Anwendungen erstellen, mit deren Hilfe Ihre Benutzer diese Geräte über ihre Smartphones oder Tablets steuern können.
+
 ## **Trello Board**
 
 Unter Trello Board versteht man das Kanban basierender Aufgaben-Verwaltungs-Onlinediesnt des Unternehmens Atlassian. Das Trello Board ermöglicht Projekt organisation, Information Austausch und weiteren Leistungen. Mit ihrer Hilfe kann sich jeder einen Überblick über die geschaffte und noch zu erledigende Aufgabe machen. 
