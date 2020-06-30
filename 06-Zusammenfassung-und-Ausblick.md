@@ -11,3 +11,8 @@ Die Sätze, welche Alexa zur Annahme von befehlen akzeptiert, sind noch limitier
 Eine zusätzliche Erweiterung des Produktes, wäre die Möglichkeit Bilder oder Auszeichnungen, die für das Meeting wichtiger waren, aufzunehmen und dies auf das Trello Board hochzuladen.
 
 ## **Fazit**
+Dank der guten Trello API, Amazon Skills, AWS deployment Dokumentation, war der Aufwand einen funktionierender Entwicklung eines Prototypes ganz überschaubar. Da der Spracheingabe schon vollständig im Echo Gerät behandelt war, müsste man sich nicht darum kümmern.
+
+Folgende Probleme sind bei der test aufgetreten:
+
+Bei der Aufruf der Funktion, könnte nicht mehrere Befehl nacheinander gegeben werden. Bei der dritte Befehl hat uns Alexa aufmerksam gemacht dass Sie der Befehl aus Technischer Grunde nicht ausführen konnte. Um das Verhalten umzugehen, haben wir jedes mal bei neuen Befehl erst mit dem Start Befehl 'öffne das Trello Board' angefangen.
