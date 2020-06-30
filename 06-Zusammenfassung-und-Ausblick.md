@@ -6,10 +6,11 @@ Das Löschen eines erledigten Aufgaben aus der Trello Board Liste erfolgt immer 
 
 In der Backend Code wurde im Programm der Trello Board Token fest programmiert damit das Programm sich immer mit der vordefinierten Trello Board verlinkt und die Befehle dort ausführt. Das Programm könnte noch erweitern werden so, dass der Auswahl von Trello Board dynamisch erfolgt damit es von verschiedener Anwender nutzbar wird. 
 
-Die Sätze, welche Alexa zur Annahme von befehlen akzeptiert, sind noch limitiert. Der User muss genau der Satz aussprechen damit Alexa versteht was aufgefordert ist. Deswegen ist aus der Nutzer Seite regelmäßig Nutzung notwendig um Erfahrung zu sammeln.
+Die Sätze, welche Alexa zur Annahme von Befehlen akzeptiert, sind noch limitiert. Der User muss genau der Satz aussprechen damit Alexa versteht was aufgefordert ist. Deswegen ist aus der Nutzer Seite regelmäßig Nutzung notwendig um Erfahrung zu sammeln.
 
 Eine zusätzliche Erweiterung des Produktes, wäre die Möglichkeit Bilder oder Auszeichnungen, die für das Meeting wichtiger waren, aufzunehmen und dies auf das Trello Board hochzuladen.
-Im rahmen unsere Entwicklung wurde nicht die Exception Fälle  gehandelt.
+
+Im rahmen unsere Entwicklung wurde nicht die Exception Fälle gehändelt.
 
 
 ## **Fazit**
@@ -17,10 +18,10 @@ Es war ein interessantes und umfangreiches Projekt, welches mit der Hilfe von gu
 
 Folgende Probleme sind bei der Testphase aufgetreten:
 
-Bei der Aufruf der Funktion, konnte nicht mehrere Befehl nacheinander gegeben werden. Bei der dritte Befehl hat uns Alexa aufmerksam gemacht, dass Sie auf einen internen Fehler gestoßen ist und der Befehl aus Technischer Gründe nicht ausführen konnte. Um das Verhalten umzugehen, haben wir jedes mal bei neuen Befehl erst mit dem Start Befehl 'öffne das Trello Board' angefangen.
+Bei dem Aufruf der Funktion, konnte nicht mehrere Befehl nacheinander gegeben werden. Bei der dritte Befehl hat uns Alexa aufmerksam gemacht, dass Sie auf einen internen Fehler gestoßen ist und der Befehl aus Technischer Gründe nicht ausgeführt werden konnte. Um das Verhalten umzugehen, haben wir für das Demo Vorführung jedes mal bei neuem Befehl erst mit dem Start Befehl 'öffne das Trello Board' angefangen.
 
-Der Ausführung von Befehlen waren "Case Sensitive" d. h. das Programm hat auf groß ein Klein Schreibung geachtet und dies besonders bei der Verschiebung eines Aufgabe von einer Liste zu eine andere. Beim auflisten von Aufgabe kam das Problem nicht vor.
+Die Ausführung von Befehlen waren "Case Sensitive" d. h. das Programm hat auf groß ein Klein Schreibung geachtet und dies besonders bei der Verschiebung eines Aufgabe von einer Liste zu eine andere. Beim auflisten von Aufgabe zum Beispiel kam das Problem nicht vor.
 
-Einige Aufgaben Bezeichnungen oder Abkürzungen hat Alexa nicht oder nur sehr schwer verstanden. Es könnte auch unter anderen an dem Aussprache liegen. An der Stelle besteht noch einen Bedarf in der Richtung Artificial Intelligence wo Alexa so trainiert wird so, dass Sie in der Lage sein genau zu interpretieren was der Anwender gemeint hat.
+Einige Aufgaben Bezeichnungen oder Abkürzungen hat Alexa nicht oder nur sehr schwer verstanden. Es könnte auch unter anderen an der Aussprache liegen. An der Stelle besteht noch einen Bedarf in der Richtung Artificial Intelligence wo Alexa so trainiert wird so, dass Sie in der Lage sein wird zu interpretieren was der Anwender gemeint hat.
 
-Da in der Programmierung die Exzeption nicht explizit gehandelt wurde, wusste Alexa nicht in solche Fälle was Sie machen muss wenn ein Befehl zum beispiel nicht vollständig abgeben wurde.
+Da in der Programmierung die Exzeption nicht explizit gehandelt wurden, wusste Alexa nicht in solche Fälle was Sie machen muss wenn ein Befehl zum beispiel nicht vollständig abgeben wurde.
