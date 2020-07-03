@@ -1,22 +1,22 @@
 ## **Amazon Echo**
 
-Amazon Echo ist einer digitaler Assistent, welcher als Lautsprecher mit sieben Mikrofonen und einer aktiven Internetverbindung dient.Er kann viele Fragen beantworten, Musik abspielen und Smart Home steuern.
-Die Funktionalität der Amazon Echo gehen darüber hinaus, dass er sogar ein google Kalender verwalten kann, der Wecker oder Timer stellen kann und Produkte in einer Einkauf Liste hinzufügen.
+Amazon Echo ist ein digitaler Assistent, welcher als Lautsprecher mit sieben Mikrofonen und einer aktiven Internetverbindung verfügt. Dieses Produkt kann viele Fragen beantworten, Musik abspielen und Smart Home steuern. 
+Die Funktionalität der Amazon Echo gehen allerdings über diese Funktionen hinaus, es können  ebenfalls ein google Kalender verwaltet kann, der Wecker oder Timer gestellt werden und Produkte in einer Einkauf Liste hinzufügen werden.
 
-Amazon Echo besteht auf verschiedene Modelle: 
+Amazon Echo besteht auf verschiedene Modellen: 
 
 ![2020_06_30_10_41_43_Echo_Vergleich_Mehr_Durchblick_bei_Amazons_Alexa_Familie_teltarif de_News](https://user-images.githubusercontent.com/62958158/86105016-190ca380-babf-11ea-865c-d39b7bf6b77a.png)
 
-Diese Modelle unterscheiden sich vor allem mit dem Preis, der Größe und Form. Die neuere Modelle sind mit Kamera ausgestattet
+Diese Modelle unterscheiden sich vor allem mit dem Preis, der Größe und Form. Die neueren Modelle sind mit Kamera ausgestattet.
 
 ## **Alexa Voice Service**
 
-Mit dem Alexa Voice Service kann mithilfe von AVS-APIs, Hardware-Kits, Softwaretools und Dokumentation auf Cloud-basierte Alexa-Funktionen zugegriffen werden. Auf der Anwender Ebene lässt sich der digitale und Sprachassistent durch des Namens "Alexa" anfangen, leicht steuern und dadurch Informationen bzw. Befehle übermittelt.
+Mit dem Alexa Voice Service kann mithilfe von AVS-APIs, Hardware-Kits, Softwaretools und Dokumentation auf Cloud-basierte Alexa-Funktionen zugegriffen werden. Auf der Anwender Ebene lässt sich der digitale und Sprachassistent durch den Namen "Alexa" ansteuern und dadurch Informationen bzw. Befehle übermittelt.
 
 ## **Alexa Skill**
 
 Alexa Skills können wie App auf einem Smartphone gesehen werden. Der Anwender kann dadurch die Funktionalität wie z.B Wecker stellen sprachlich ausführen lassen.
-Der Funktionsumfang der Amazon Echo Lautsprecher und der auf ihnen installierten Sprachsoftware Alexa kann jederzeit erweitern werden um die Bedürfnisse des Anwenders abzudecken. Damit die Funktionalität erweitern werden, stellt Amazon eine Sammlung von self-Service API's, Tools, Dokumentationen und Codebeispielen zur Verfügung.
+Der Funktionsumfang der Amazon Echo Lautsprecher und der auf ihnen installierten Sprachsoftware Alexa kann jederzeit erweitern werden, um die Bedürfnisse des Anwenders abzudecken. Damit die Funktionalität erweitern werden, stellt Amazon eine Sammlung von self-Service API's, Tools, Dokumentationen und Codebeispielen zur Verfügung.
 
 ## **Amazon Web Service (AWS) Lambda**
 
@@ -24,10 +24,12 @@ AWS IoT bietet eine sichere, bidirektionale Kommunikation zwischen internetgebun
 
 ## **Trello Board**
 
-Unter Trello Board versteht man das Kanban basierender Aufgaben-Verwaltungs-Onlinediesnt des Unternehmens Atlassian. Das Trello Board ermöglicht Projekt organisation, Information Austausch und weiteren Leistungen. Mit ihrer Hilfe kann sich jeder einen Überblick über die geschaffte und noch zu erledigende Aufgabe machen. 
+Unter Trello Board versteht man das Kanban basierender Aufgaben-Verwaltungs-Onlinedienst des Unternehmens Atlassian. Das Trello Board ermöglicht Projekt Organisation, Information Austausch und weiteren Leistungen. Mit ihrer Hilfe kann sich jeder einen Überblick über die erledigten als auch noch zu erledigenden Aufgabe verschaffen.
+ 
 Boards bestehen aus Listen und Karten. Listen stehen hierbei oft für einen Workflow oder Prozess, während Karten Aufgaben darstellen und in den verschiedenen Listen solange bestehen bleiben, bis sie erledigt sind.
 
-Das Trello Board sieht so aus:
+Das Trello Board stellt sich wie folgt dar:
+
 
 ![2020_06_27_21_04_49_Fotos](https://user-images.githubusercontent.com/62958158/86172142-315fdb00-bb1e-11ea-8887-aad28d352f10.png)
 
