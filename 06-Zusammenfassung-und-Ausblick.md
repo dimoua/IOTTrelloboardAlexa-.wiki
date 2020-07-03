@@ -2,14 +2,20 @@
 
 Durch die erfolgreiche Implementierung des Minimum Viable Product, kann die Zusammenarbeit im Team an der Hermann-Hollerith-Center verbessern werden und die Medienbrüche werden vermindert. Es gibt allerdings immer noch Funktionserweiterungen, welche noch umgesetzt werden können:
 
-Das Löschen einer erledigten Aufgabe aus der Trello Board Liste erfolgt immer über den Alexa Befehl. Das Produkt könnte automatisiert werden, so dass Tasks die bereits auf der Liste als "erledigt" stehen nach einer gewisse Zeit automatisch gelöscht werden.
+    Das Löschen einer erledigten Aufgabe aus der Trello Board Liste erfolgt immer über den Alexa Befehl. Das Produkt könnte automatisiert werden, so dass 
+    Tasks die bereits auf der Liste als "erledigt" stehen nach einer gewisse Zeit automatisch gelöscht werden.
 
-Im Backend Code wurde im Programm der Trello Board Token fest einprogrammiert damit sich das Programm immer mit dem vordefinierten Trello Board verlinkt und die Befehle dort ausführt. Das Programm könnte zudem noch erweitern werden, dass die Auswahl von Trello Board dynamisch erfolgt. Dadurch wäre dies von verschiedenen Anwendern nutzbarer.
+    Im Backend Code wurde im Programm der Trello Board Token fest einprogrammiert damit sich das Programm immer mit dem vordefinierten Trello Board 
+    verlinkt und die Befehle dort ausführt. Das Programm könnte zudem noch erweitern werden, dass die Auswahl von Trello Board dynamisch erfolgt. Dadurch 
+    wäre dies von verschiedenen Anwendern nutzbarer.
 
-Die Sätze, welche Alexa zur Annahme von Befehlen akzeptiert, sind noch limitiert. Der User muss genau der Satz aussprechen damit Alexa versteht was aufgefordert ist. Deswegen ist Anwendersicht eine regelmäßige Nutzung erforderlich, um Erfahrung zu sammeln.
+    Die Sätze, welche Alexa zur Annahme von Befehlen akzeptiert, sind noch limitiert. Der User muss genau der Satz aussprechen damit Alexa versteht was 
+    aufgefordert ist. Deswegen ist Anwendersicht eine regelmäßige Nutzung erforderlich, um Erfahrung zu sammeln.
 
-Eine zusätzliche Erweiterung des Produktes, wäre die Möglichkeit Bilder oder Auszeichnungen, die für das Meeting wichtiger waren, aufzunehmen und dies auf das Trello Board hochzuladen.
-Im Rahmen unsere Entwicklung wurde keinerlei Exception Handling berücksichtigt.
+    Eine zusätzliche Erweiterung des Produktes, wäre die Möglichkeit Bilder oder Auszeichnungen, die für das Meeting wichtiger waren, aufzunehmen und 
+    dies auf das Trello Board hochzuladen.
+
+    Im Rahmen unsere Entwicklung wurde keinerlei Exception Handling berücksichtigt.
 
 
 
