@@ -69,5 +69,11 @@ Um die Funktion zu dem Alexa Skill zu binden, wird auf "trigger" geklickt.
 
 Dann wird als Trigger Alexa Skill Kit ausgewählt. Im Feld Skill wird die Skill ID von der oben definierte Skill eingegeben und mit "add" bestätigt.
 
+![aws_8](https://user-images.githubusercontent.com/62958158/87554635-a7cf1200-c6b4-11ea-9607-54af139e07d7.JPG)
+
 Danach wird der Java Händler konfiguriert. Dieser Händler ist die Hauptklasse, die gestartet wird, wenn die Funktion getriggert ist.
 Zum Schluss wird das Java Programm als JAR klasse hochgeladen.
+
+![aws_9](https://user-images.githubusercontent.com/62958158/87554792-dea52800-c6b4-11ea-8e76-920c100cc0bd.jpg)
+
+![aws_10](https://user-images.githubusercontent.com/62958158/87554712-c2a18680-c6b4-11ea-8762-0816ccf178dd.JPG)
