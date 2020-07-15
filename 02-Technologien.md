@@ -33,7 +33,7 @@ Das Trello Board stellt sich wie folgt dar:
 
 ![2020_06_27_21_04_49_Fotos](https://user-images.githubusercontent.com/62958158/86172142-315fdb00-bb1e-11ea-8887-aad28d352f10.png)
 
-
+Auf das folgende Bild werden die allgemeine Vorteile des Trello Board dargestellt.
 
 ![2020_06_30_21_49_39_Trello_nutzen_in_KMU_Hilfe_bei_der_Einführung_Unternehmensberatung_Axel_Sch](https://user-images.githubusercontent.com/62958158/86170655-bd243800-bb1b-11ea-823d-a4c6e18b07ca.png)
 
