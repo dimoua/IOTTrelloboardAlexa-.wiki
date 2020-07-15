@@ -59,10 +59,12 @@ Es öffnet sich ein Fenster, wo der Funktionsname und das Runtime angegeben werd
 
 ![aws_3](https://user-images.githubusercontent.com/62958158/87553722-8de0ff80-c6b3-11ea-85fb-f7cba172a41d.JPG)
 
-Mit dem Klick auf „Create function“ wird die Funktion erstellt.
+Mit dem Klick auf "Create function" wird die Funktion erstellt.
 
 ![aws_6](https://user-images.githubusercontent.com/62958158/87554049-edd7a600-c6b3-11ea-965f-c8e91f58116d.JPG)
 
-Um die Funktion zu dem Alexa Skill zu binden, wird auf „trigger“ geklickt.
+Um die Funktion zu dem Alexa Skill zu binden, wird auf "trigger" geklickt.
 
 ![aws_7](https://user-images.githubusercontent.com/62958158/87554100-0051df80-c6b4-11ea-8c91-c2626f17f736.JPG)
+
+Dann wird als Trigger Alexa Skill Kit ausgewählt. Im Feld Skill wird die Skill ID von der oben definierte Skill eingegeben und mit "add" bestätigt.
