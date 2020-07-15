@@ -33,7 +33,7 @@ In dem ListTasktIntent wird die Aufgabelaufleistungsanfrage entgegen genommen un
 
 **AssignTaskIntent** 
 
-In dem AssignTaskIntent wird die Zuweisungsanfrage entgegen genommen. Der Utterance wurde wie folgt dargestellt:** weise {task} von der Liste {list} an {username}** zu. Der Parameter {task} kann mit der Benennung der Trello Board Task ersetzt werden und der Parameter {list} kann mit der Listenname ersetzt werden, wo der Task sich befindet. Mit dem {username} ist der Trello Nutzer, an dem die Aufgabe zugewiesen wird, gemeint.
+In dem AssignTaskIntent wird die Zuweisungsanfrage entgegen genommen. Der Utterance wurde wie folgt dargestellt:**weise {task} von der Liste {list} an {username}** zu. Der Parameter {task} kann mit der Benennung der Trello Board Task ersetzt werden und der Parameter {list} kann mit der Listenname ersetzt werden, wo der Task sich befindet. Mit dem {username} ist der Trello Nutzer, an dem die Aufgabe zugewiesen wird, gemeint.
 
 **DeleteTaskIntent**
 
@@ -41,7 +41,7 @@ Dieses Intent wird verwendet als Handler um die Entfernung einer Aufgabe von ein
 
 **MoveTaskIntent**
 
-Es setzt eine Aufgabe zu einer Liste. Der utterance ist: {setzte} task auf {list}
+Es setzt eine Aufgabe zu einer Liste. Der utterance ist: **{setzte} task auf {list}**
 
 Nach der erfolgreiche Erstellung des Skill, wird nun die Lambda Funktion erstellt. Die lambda Funktion wird eine Anfrage vom Alexa Skill bekommen und daraus einen REST Aufruf auf die Trello Board durchführen und die Rückmeldung an dem Skill zurückschicken.
 
