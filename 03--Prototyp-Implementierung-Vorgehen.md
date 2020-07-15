@@ -46,3 +46,6 @@ Es setzt eine Aufgabe zu einer Liste. Der utterance ist: **{setzte} task auf {li
 Nach der erfolgreiche Erstellung des Skill, wird nun die Lambda Funktion erstellt. Die lambda Funktion wird eine Anfrage vom Alexa Skill bekommen und daraus einen REST Aufruf auf die Trello Board durchführen und die Rückmeldung an dem Skill zurückschicken.
 
 ## **Erstellung der lambda Funktion.**
+
+Um die Lambda Funktion in dem Amazon AWS Konsole zu erstellen, wurde einem AWS educative Konto verwendet. Der Zugriff auf dem AWS educative Konto wird gewähren indem der Anwender sich mit der Hilfe eines Users und Password anmeldet. Nach der erfolgreiche Anmeldung wird der Lambda als Service ausgewählt. 
+
