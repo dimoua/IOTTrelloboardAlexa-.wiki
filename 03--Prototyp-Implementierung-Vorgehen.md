@@ -7,3 +7,7 @@ Um dem Skill in Alexa Developer Konsole zu erstellen, wurde uns ein Amazon Konto
 Nach entsprechende Eingabe kann der Anwender auf "Create Skill" drücken.
 
 ![create_skill_1](https://user-images.githubusercontent.com/62958158/87520852-d385d400-c683-11ea-9942-f8f98321bb5e.JPG)
+
+![create_skill_2](https://user-images.githubusercontent.com/62958158/87523982-e6020c80-c687-11ea-9dd1-de9822539a03.JPG)
+
+![6](https://user-images.githubusercontent.com/62958158/87524108-0f229d00-c688-11ea-8ac0-1e29d70818c6.JPG)
