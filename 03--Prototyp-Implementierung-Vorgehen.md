@@ -57,4 +57,6 @@ Es wird ein neues Fenster geöffnet. In diesem Fenster klick man auf "create fun
 
 Es öffnet sich ein Fenster, wo der Funktionsname und das Runtime angegeben werden. Als Runtime wurde Java 11 verwendet.
 
+![aws_3](https://user-images.githubusercontent.com/62958158/87553722-8de0ff80-c6b3-11ea-85fb-f7cba172a41d.JPG)
+
 Mit dem Klick auf „Create function“ wird die Funktion erstellt.
