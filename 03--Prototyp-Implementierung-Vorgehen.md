@@ -12,7 +12,7 @@ Vor der vollständigen Erstellung des Skills, wird der Anwender gebeten ein Temp
 
 ![create_skill_2](https://user-images.githubusercontent.com/62958158/87523982-e6020c80-c687-11ea-9dd1-de9822539a03.JPG)
 
-Für unseren Prototyp wurde **"Hello Word Skill" **verwendet und nach einem Klick auf **"continue with template"** Button, wurde der Skill erfolgreich erstellt.
+Für unseren Prototyp wurde **"Hello Word Skill" ** verwendet und nach einem Klick auf **"continue with template"** Button, wurde der Skill erfolgreich erstellt.
 Dazu wir der Anwender direkt zu den Dashboard weitergeleitet wo er das **"skill invocation name"** eingeben kann.
 Das **"skill invocation name"** ist der name mit denen der Skill angetriggert wird. Wir haben uns entschieden der Skill mit den Name **"mein trello Board"** anzutriggern.
 
