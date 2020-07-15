@@ -52,3 +52,5 @@ Um die Lambda Funktion in dem Amazon AWS Konsole zu erstellen, wurde einem AWS e
 ![aws_1](https://user-images.githubusercontent.com/62958158/87552262-bc5ddb00-c6b1-11ea-822f-66842f2e7358.JPG) 
 
 Es wird ein neues Fenster geöffnet. In diesem Fenster klick man auf "create function"
+
+![aws_2](https://user-images.githubusercontent.com/62958158/87553347-1f03a680-c6b3-11ea-8bb5-1bff53e0c3d6.JPG)
