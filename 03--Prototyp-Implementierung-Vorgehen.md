@@ -2,4 +2,8 @@
 
 Um dem Skill in Alexa Developer Konsole zu erstellen, wurde uns ein Amazon Konto von dem Herman Hollerith Zentrum zur Verfügung gestellt. Sobald man mit der Amazon Konto erfolgreich angemeldet ist, musste er der Reite "Skills" auswählen. Es öffnete sich ein Fenster, wo der Skillname und Sprache aufgefordert sind.
 
+![0](https://user-images.githubusercontent.com/62958158/87520638-8a358480-c683-11ea-8443-585eda068c2d.JPG)
+
 Nach entsprechende Eingabe kann der Anwender auf "Create Skill" drücken.
+
+![create_skill_1](https://user-images.githubusercontent.com/62958158/87520852-d385d400-c683-11ea-9942-f8f98321bb5e.JPG)
