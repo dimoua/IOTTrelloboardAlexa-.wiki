@@ -26,3 +26,22 @@ Es wurde vier Händlers definiert:
       AssignTaskIntent
       DeleteTaskIntent
       MoveTaskIntent
+
+**ListTasktIntent**
+
+In dem ListTasktIntent wird die Aufgabelaufleistungsanfrage entgegen genommen und an dem Lambda Funktion weitergeleitet. Der eingegebenen Parameter hier ist **der Name der Trello List**. Dazu wurde auch der Utterance definiert. Unter Utterance versteht man eine Beispielfrage, welche an Alexa gestellt wird, um diesen Händler zu starten. Für unsere Implementierung wurde die folgende Frage als Utterance definiert: **Was steht als Aufgaben auf {list}**.
+
+**AssignTaskIntent** 
+
+In dem AssignTaskIntent wird die Zuweisungsanfrage entgegen genommen. Der Utterance wurde wie folgt dargestellt:** weise {task} von der Liste {list} an {username}** zu. Der Parameter {task} kann mit der Benennung der Trello Board Task ersetzt werden und der Parameter {list} kann mit der Listenname ersetzt werden, wo der Task sich befindet. Mit dem {username} ist der Trello Nutzer, an dem die Aufgabe zugewiesen wird, gemeint.
+
+**DeleteTaskIntent**
+
+Dieses Intent wird verwendet als Handler um die Entfernung einer Aufgabe von einer Liste zu ermöglichen. Der utterance wurde wie folgt definiert: **entfern {task} von {list}**.
+
+**MoveTaskIntent**
+
+Es setzt eine Aufgabe zu einer Liste. Der utterance ist: {setzte} task auf {list}
+
+Nach der erfolgreiche Erstellung des Skill, wird nun die Lambda Funktion erstellt. Die lambda Funktion wird eine Anfrage vom Alexa Skill bekommen und daraus einen REST Aufruf auf die Trello Board durchführen und die Rückmeldung an dem Skill zurückschicken.
+
