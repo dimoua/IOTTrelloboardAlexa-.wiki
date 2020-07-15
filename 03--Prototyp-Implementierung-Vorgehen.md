@@ -60,3 +60,5 @@ Es öffnet sich ein Fenster, wo der Funktionsname und das Runtime angegeben werd
 ![aws_3](https://user-images.githubusercontent.com/62958158/87553722-8de0ff80-c6b3-11ea-85fb-f7cba172a41d.JPG)
 
 Mit dem Klick auf „Create function“ wird die Funktion erstellt.
+
+Um die Funktion zu dem Alexa Skill zu binden, wird auf „trigger“ geklickt.
