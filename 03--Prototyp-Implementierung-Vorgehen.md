@@ -54,3 +54,7 @@ Um die Lambda Funktion in dem Amazon AWS Konsole zu erstellen, wurde einem AWS e
 Es wird ein neues Fenster geöffnet. In diesem Fenster klick man auf "create function"
 
 ![aws_2](https://user-images.githubusercontent.com/62958158/87553347-1f03a680-c6b3-11ea-8bb5-1bff53e0c3d6.JPG)
+
+Es öffnet sich ein Fenster, wo der Funktionsname und das Runtime angegeben werden. Als Runtime wurde Java 11 verwendet.
+
+Mit dem Klick auf „Create function“ wird die Funktion erstellt.
