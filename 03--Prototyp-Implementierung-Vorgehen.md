@@ -1,1 +1,1 @@
-**## **Erstellungs des Skills in Alexa developer Console
+## **Erstellung des Skills in Alexa developer Console**
