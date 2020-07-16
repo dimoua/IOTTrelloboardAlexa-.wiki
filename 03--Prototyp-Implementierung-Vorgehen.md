@@ -89,7 +89,7 @@ Mit diesem Tool kann packet gebaut werden, welche in Lambda hochgeladen werden. 
 
 ## **Bibliotheke**
 
-
+![2020_07_16_15_44_19_Backend docx_Geschützte_Ansicht_Word](https://user-images.githubusercontent.com/62958158/87678540-5fc6f280-c77b-11ea-9b6f-2dae5c05fb4e.png)
 
 Kurzbeschreibung der Dependecies:
       
@@ -130,5 +130,7 @@ Trello bietet eine einfache RESTful-Web-API (hier dokumentiert), bei der jeder R
 
 Ergänzend zu der URI wird ein Anwendungsschlüssel gebraucht, um auf das Trello-Board zugreiffen zu können. Die Anwendungsschlüssel lässt sich generieren, indem einen Benutzer sich bei Trello anmelden und dann https://trello.com/1/appKey/generate besucht.
 Bei Anforderungen an Trello, kann w je nach dem Resourcen-Typ die URI wie folgt ausehen: https://api.trello.com/1/board/<board-id>?key=<Anwendunschlüssel>.
+
+![2020_07_16_15_43_27_Fotos](https://user-images.githubusercontent.com/62958158/87678553-63f31000-c77b-11ea-966c-8c77a9d3d318.png)
 
 
