@@ -1,3 +1,7 @@
+
+
+# **Frontend Entwicklung**
+
 ## **Erstellung des Skills in Alexa developer Console**
 
 Um dem Skill in Alexa Developer Konsole zu erstellen, wurde uns ein Amazon Konto von dem Herman Hollerith Zentrum zur Verfügung gestellt. Sobald man mit der Amazon Konto erfolgreich angemeldet ist, musste er der Reite "Skills" auswählen. Es öffnete sich ein Fenster, wo der Skillname und Sprache aufgefordert sind.
@@ -77,3 +81,14 @@ Zum Schluss wird das Java Programm als JAR klasse hochgeladen.
 ![aws_9](https://user-images.githubusercontent.com/62958158/87554792-dea52800-c6b4-11ea-8e76-920c100cc0bd.jpg)
 
 ![aws_10](https://user-images.githubusercontent.com/62958158/87554712-c2a18680-c6b4-11ea-8762-0816ccf178dd.JPG)
+
+# **Backend Entwicklung**
+
+Für die Entwicklungswerkzeuge für die Umgebung, wurde das Maven verwendet. Maven ist ein Build-Management-Tool der Apache Software Foundation, das auf Java basiert. Es kann insbesondere zum Erstellen und Verwalten standardisierter Java-Programme verwendet werden.
+Mit diesem Tool kann packet gebaut werden, welche in Lambda hochgeladen werden. In folgenden wird die Architecture und die benötigte Bibliotheke für das Backend beschrieben.
+A.	Bibliotheke
+
+Kurzbeschreibung der Dependecies:
+•	Ask-sdk sind Alexa-Skills-Komponenten (einschließlich DynaboDb-Datenbankabhängigkeiten, Unterstützung für AWS Lambda- und Apache-Clients) und Kernprotokollierungskomponenten. Bei der Protokollierung fehlt jedoch die Protokollierungskomponente, die die nächste Abhängigkeit vollständig ausfüllt.
+•	unirest-java Unirest ist eine schlanke HTTP-Client-Bibliothek von Mashape.
+
