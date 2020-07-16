@@ -106,23 +106,23 @@ Kurzbeschreibung der Dependecies:
 
 Der RequestHandler ist der Code, der für die Ausführung von Vorgängen für einen oder mehrere Arten eingehender Anforderungen (Intent) verantwortlich ist. Je nach Anwendungsfall, gibt es einen RequestHandler.
 
-LaunchRequestHandler
+**LaunchRequestHandler**
 
 Es werden Fälle behandelt, in denen Benutzer Alexa-Skill anfordern, aber keine bestimmte Intent angeben.
 
-StreamHandler
+**StreamHandler**
 
 Die Verschiedene Handler werden durch dieser erzeugt.
 
-FallBackIntentHandler
+**FallBackIntentHandler**
 
 Dieser Handler dient dazu die Fehlersituation abzufangen, wenn das Skill Beispielweise den Befehl nicht ganz genau verstanden hat. 
 
-CancelAndStopIntentHandler
+**CancelAndStopIntentHandler**
 
 Bei dem Aufruf dieser Handler, wird die Anwendung beendet.
 
-HelpIntentHandler
+**HelpIntentHandler**
 
 Dieser Handler wird benötigt, um generell der Benutzer über Bedienung der Anwendung zu unterstutzen.
 
