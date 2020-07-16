@@ -93,9 +93,9 @@ Mit diesem Tool kann packet gebaut werden, welche in Lambda hochgeladen werden. 
 
 Kurzbeschreibung der Dependecies:
       
-     Ask-sdk sind Alexa-Skills-Komponenten (einschließlich DynaboDb-Datenbankabhängigkeiten, Unterstützung für AWS Lambda- und Apache-Clients) und 
-     Kernprotokollierungskomponenten. Bei der Protokollierung fehlt jedoch die Protokollierungskomponente, die die nächste Abhängigkeit vollständig 
-     ausfüllt.
+     Ask-sdk sind Alexa-Skills-Komponenten (einschließlich DynaboDb-Datenbankabhängigkeiten, Unterstützung
+     für AWS Lambda- und Apache-Clients) und Kernprotokollierungskomponenten. Bei der Protokollierung fehlt 
+     jedoch die Protokollierungskomponente, die die nächste Abhängigkeit vollständig ausfüllt.
 
      unirest-java Unirest ist eine schlanke HTTP-Client-Bibliothek von Mashape.
 
