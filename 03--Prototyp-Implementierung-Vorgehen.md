@@ -86,7 +86,8 @@ Zum Schluss wird das Java Programm als JAR klasse hochgeladen.
 
 Für die Entwicklungswerkzeuge für die Umgebung, wurde das Maven verwendet. Maven ist ein Build-Management-Tool der Apache Software Foundation, das auf Java basiert. Es kann insbesondere zum Erstellen und Verwalten standardisierter Java-Programme verwendet werden.
 Mit diesem Tool kann packet gebaut werden, welche in Lambda hochgeladen werden. In folgenden wird die Architecture und die benötigte Bibliotheke für das Backend beschrieben.
-A.	Bibliotheke
+
+## **Bibliotheke**
 
 Kurzbeschreibung der Dependecies:
       
@@ -95,4 +96,38 @@ Kurzbeschreibung der Dependecies:
      ausfüllt.
 
      unirest-java Unirest ist eine schlanke HTTP-Client-Bibliothek von Mashape.
+
+
+## **Architektur**
+
+
+### **RequestHandler**
+Der RequestHandler ist der Code, der für die Ausführung von Vorgängen für einen oder mehrere Arten eingehender Anforderungen (Intent) verantwortlich ist. Je nach Anwendungsfall, gibt es einen RequestHandler.
+
+LaunchRequestHandler
+Es werden Fälle behandelt, in denen Benutzer Alexa-Skill anfordern, aber keine bestimmte Intent angeben.
+
+StreamHandler
+Die Verschiedene Handler werden durch dieser erzeugt.
+
+FallBackIntentHandler
+Dieser Handler dient dazu die Fehlersituation abzufangen, wenn das Skill Beispielweise den Befehl nicht ganz genau verstanden hat. 
+
+CancelAndStopIntentHandler
+Bei dem Aufruf dieser Handler, wird die Anwendung beendet.
+
+HelpIntentHandler
+Dieser Handler wird benötigt, um generell der Benutzer über Bedienung der Anwendung zu unterstutzen.
+
+### **Trello API**
+Trello bietet eine einfache RESTful-Web-API (hier dokumentiert), bei der jeder Ressourcentyp (z. B. eine Karte, ein Board oder ein Mitglied) einen URI hat, mit dem Sie interagieren können. Wenn Sie beispielsweise die API verwenden möchten, um Informationen zum Trello-Board abzurufen, kann der Aufbau des URIs wie folgt aussehen: https://api.trello.com/1/boards/<board-id>.
+
+     Alle API Anfrage geht über https://api.trello.com
+     Der /1 path von URI ist die API Version.
+     Der /boards Teil bedeutet, dass wir die Anfrage an Trello Board schicken
+     <board-id> ist die Identifikation von dem Board an welcher die Anfrage geschickt wird.
+
+Ergänzend zu der URI wird ein Anwendungsschlüssel gebraucht, um auf das Trello-Board zugreiffen zu können. Die Anwendungsschlüssel lässt sich generieren, indem einen Benutzer sich bei Trello anmelden und dann https://trello.com/1/appKey/generate besucht.
+Bei Anforderungen an Trello, kann w je nach dem Resourcen-Typ die URI wie folgt ausehen: https://api.trello.com/1/board/<board-id>?key=<Anwendunschlüssel>.
+
 
