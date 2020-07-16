@@ -11,15 +11,19 @@ Nach entsprechende Eingabe kann der Anwender auf "Create Skill" drücken.
 
 ![create_skill_1](https://user-images.githubusercontent.com/62958158/87520852-d385d400-c683-11ea-9942-f8f98321bb5e.JPG)
 
+
 Vor der vollständigen Erstellung des Skills, wird der Anwender gebeten ein Template auszuwählen, welches zu seinem Skill hinzugefügt wird.
 
+
 ![create_skill_2](https://user-images.githubusercontent.com/62958158/87523982-e6020c80-c687-11ea-9dd1-de9822539a03.JPG)
+
 
 Für unseren Prototyp wurde **"Hello Word Skill"** verwendet und nach einem Klick auf **"continue with template"** Button, wurde der Skill erfolgreich erstellt.
 Dazu wir der Anwender direkt zu den Dashboard weitergeleitet wo er das **"skill invocation name"** eingeben kann.
 Das **"skill invocation name"** ist der name mit denen der Skill angetriggert wird. Wir haben uns entschieden der Skill mit dem Name **"mein trello Board"** anzutriggern.
 
 ![6](https://user-images.githubusercontent.com/62958158/87524108-0f229d00-c688-11ea-8ac0-1e29d70818c6.JPG)
+
 
 Als nächstes werden die **"Intent"** definiert. Die **"Intent" sind Handler **, die verwenden werden für die Anfrage an **"mein trello board"** Skill.
 
@@ -52,34 +56,50 @@ Nach der erfolgreiche Erstellung des Skill, wird nun die Lambda Funktion erstell
 
 Um die Lambda Funktion in dem Amazon AWS Konsole zu erstellen, wurde einem AWS educative Konto verwendet. Der Zugriff auf dem AWS educative Konto wird gewähren indem der Anwender sich mit der Hilfe eines Users und Password anmeldet. Nach der erfolgreiche Anmeldung wird der Lambda als Service ausgewählt.
 
+
 ![aws_1](https://user-images.githubusercontent.com/62958158/87552262-bc5ddb00-c6b1-11ea-822f-66842f2e7358.JPG) 
+
 
 Es wird ein neues Fenster geöffnet. In diesem Fenster klick man auf "create function"
 
+
 ![aws_2](https://user-images.githubusercontent.com/62958158/87553347-1f03a680-c6b3-11ea-8bb5-1bff53e0c3d6.JPG)
+
 
 Es öffnet sich ein Fenster, wo der Funktionsname und das Runtime angegeben werden. Als Runtime wurde Java 11 verwendet.
 
+
 ![aws_3](https://user-images.githubusercontent.com/62958158/87553722-8de0ff80-c6b3-11ea-85fb-f7cba172a41d.JPG)
+
 
 Mit dem Klick auf "Create function" wird die Funktion erstellt.
 
+
 ![aws_6](https://user-images.githubusercontent.com/62958158/87554049-edd7a600-c6b3-11ea-965f-c8e91f58116d.JPG)
+
 
 Um die Funktion zu dem Alexa Skill zu binden, wird auf "trigger" geklickt.
 
+
 ![aws_7](https://user-images.githubusercontent.com/62958158/87554100-0051df80-c6b4-11ea-8c91-c2626f17f736.JPG)
+
 
 Dann wird als Trigger Alexa Skill Kit ausgewählt. Im Feld Skill wird die Skill ID von der oben definierte Skill eingegeben und mit "add" bestätigt.
 
+
 ![aws_8](https://user-images.githubusercontent.com/62958158/87554635-a7cf1200-c6b4-11ea-9607-54af139e07d7.JPG)
+
 
 Danach wird der Java Händler konfiguriert. Dieser Händler ist die Hauptklasse, die gestartet wird, wenn die Funktion getriggert ist.
 Zum Schluss wird das Java Programm als JAR klasse hochgeladen.
 
+
 ![aws_9](https://user-images.githubusercontent.com/62958158/87554792-dea52800-c6b4-11ea-8e76-920c100cc0bd.jpg)
 
+
 ![aws_10](https://user-images.githubusercontent.com/62958158/87554712-c2a18680-c6b4-11ea-8762-0816ccf178dd.JPG)
+
+
 
 # **Backend Entwicklung**
 
@@ -88,7 +108,9 @@ Mit diesem Tool kann packet gebaut werden, welche in Lambda hochgeladen werden. 
 
 ## **Bibliotheke**
 
+
 ![2020_07_16_15_44_19_Backend docx_Geschützte_Ansicht_Word](https://user-images.githubusercontent.com/62958158/87678540-5fc6f280-c77b-11ea-9b6f-2dae5c05fb4e.png)
+
 
 Kurzbeschreibung der Dependecies:
       
@@ -137,6 +159,7 @@ Trello bietet eine einfache RESTful-Web-API (hier dokumentiert), bei der jeder R
 
 Ergänzend zu der URI wird ein Anwendungsschlüssel gebraucht, um auf das Trello-Board zugreiffen zu können. Die Anwendungsschlüssel lässt sich generieren, indem einen Benutzer sich bei Trello anmelden und dann https://trello.com/1/appKey/generate besucht.
 Bei Anforderungen an Trello, kann w je nach dem Resourcen-Typ die URI wie folgt ausehen: https://api.trello.com/1/board/<board-id>?key=<Anwendunschlüssel>.
+
 
 ![2020_07_16_15_43_27_Fotos](https://user-images.githubusercontent.com/62958158/87678553-63f31000-c77b-11ea-966c-8c77a9d3d318.png)
 
