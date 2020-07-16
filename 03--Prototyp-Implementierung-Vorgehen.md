@@ -102,6 +102,8 @@ Kurzbeschreibung der Dependecies:
 
 ## **Architektur**
 
+Für die Architektur Umsetzung, wurde die RequestHandler und das Trello API verwendet.
+
 ### **RequestHandler**
 
 Der RequestHandler ist der Code, der für die Ausführung von Vorgängen für einen oder mehrere Arten eingehender Anforderungen (Intent) verantwortlich ist. Je nach Anwendungsfall, gibt es einen RequestHandler.
