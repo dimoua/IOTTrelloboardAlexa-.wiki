@@ -1,5 +1,4 @@
 
-
 # **Frontend Entwicklung**
 
 ## **Erstellung des Skills in Alexa developer Console**
