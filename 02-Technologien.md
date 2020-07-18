@@ -39,4 +39,6 @@ Auf das folgende Bild werden die allgemeine Vorteile des Trello Boards dargestel
 
 API steht für Application programming Interface und ist eine Anwendungsschnittstelle( genauer Schnittstelle zur Programmierung von Anwendungen), der von einem Softwaresystem anderen Programmen zur Anbindung an das System zur Verfügung gestellt wird.
 
+Auf das Bild, wird unsere API Struktur dargestellt:
+
 ![2020_06_27_22_27_34_API](https://user-images.githubusercontent.com/62958158/87337880-7df6dd80-c544-11ea-9e24-8d72360a4c77.png)
