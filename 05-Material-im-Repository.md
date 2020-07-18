@@ -1,9 +1,19 @@
 
-Projekt Vorstellungsvideo Link  https://youtu.be/1XUR4v5JjJI
+Unter den unten angegeben Links befinden sich die für den Prototypen eingesetzten Quellcodes, das Erklärvido und das Demo Video.
 
-Projekt Code Link  https://github.com/dimoua/IOTTrelloboardAlexa-.git
+**Projekt Vorstellungsvideo(Erklärvideo) Link**  
 
-Powerpoint Präsentation  Link https://drive.google.com/file/d/1Yr8Oq6A8fMuwE5oMk7DDGwVvv7L3xh59/view?usp=sharing
+https://youtu.be/1XUR4v5JjJI
 
-Prototyp Demo Link https://www.youtube.com/watch?v=BTkSZyGsWMU&feature=youtu.be 
+**Projekt Code Link** 
+
+https://github.com/dimoua/IOTTrelloboardAlexa-.git
+
+**Powerpoint Präsentation Link**  
+
+https://drive.google.com/file/d/1Yr8Oq6A8fMuwE5oMk7DDGwVvv7L3xh59/view?usp=sharing
+
+**Prototyp Demo Link** 
+
+https://www.youtube.com/watch?v=BTkSZyGsWMU&feature=youtu.be 
 
