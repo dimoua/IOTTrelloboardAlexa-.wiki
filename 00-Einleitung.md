@@ -26,7 +26,7 @@ Das Projekt wurde in vier Teilprojekte aufgeteilt:
 
 Arnaud Kamlo und Eric Manjone haben sich sowohl um die Frontend als auch um die Backend Entwicklung gekümmert. Sie haben sich bezüglich dem Zusammenspiel zwischen dem Benutzer, Amazon Echo und das Trello Board auseinandergesetzt. Sowie die Implementierung des API calls von Lambda zu Google Services.
 
-Martine Tsafack hat das Software Testing übernommen und die administrativen Tätigkeiten. Hierbei ging es vor allem um die gesamte Dokumentation des Projektes, die Projekt Leitung, die Erstellung eines Erklär-Videos, das Value Proposition Canvas verfassen und die Präsentation Vorführung . Neben die Administrativen Tätigkeiten, hat Sie zudem bei der Test Durchführung der Entwicklungsprozess unterstützen.
+Martine Tsafack hat das Software Testing und die administrativen Tätigkeiten übernommen. Hierbei ging es vor allem um die gesamte Dokumentation des Projektes, die Projekt Leitung, die Erstellung eines Erklär-Videos, das Value Proposition Canvas verfassen und die Präsentation Vorführung . Neben die Administrativen Tätigkeiten, hat Sie zudem bei der Test Durchführung der Entwicklungsprozess unterstützen.
 
 ## **Aufgabe Liste**
 
