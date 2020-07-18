@@ -1,5 +1,5 @@
 
-Unter den unten angegeben Links befinden sich die für den Prototypen eingesetzten Quellcodes, das Erklärvido und das Demo Video.
+Unter den unten angegeben Links befinden sich die für den Prototypen eingesetzten Quellcodes, das Erklärvideo und das Demo Video.
 
 **Projekt Vorstellungsvideo(Erklärvideo) Link**  
 
