@@ -42,7 +42,7 @@ Folgende Grafik beschreibt das Customer Segment anhand unserer Aufgabestellung:
 
 <img width="397" alt="Customer Segment" src="https://user-images.githubusercontent.com/62958158/85233577-c15ba180-b407-11ea-9ea9-d33b90e95a09.PNG">            
 
-Aus der Customer Segment im Bezug auf das Ziel des Projektes, könnte die folgende Frage gestellt werden, stellt sich die Frage **wie kann am besten die Aufgabe im Team verteilt werden und eine komfortable Aufgabe Status Überblick verschaffen** heraus?
+Aus der Customer Segment im Bezug auf das Ziel des Projektes, stellt sich die Frage **wie kann am besten die Aufgabe im Team verteilt werden und eine komfortable Aufgabe Status Überblick zu verschaffen** heraus?
 
 
 
