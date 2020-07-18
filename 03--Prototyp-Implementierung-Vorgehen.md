@@ -28,7 +28,7 @@ Das **"skill invocation name"** ist der name mit denen der Skill angetriggert wi
 ![6](https://user-images.githubusercontent.com/62958158/87524108-0f229d00-c688-11ea-8ac0-1e29d70818c6.JPG)
 
 
-Als nächstes werden die **"Intent"** definiert. Die **"Intent" sind Handler **, die verwenden werden für die Anfrage an **"mein trello board"** Skill.
+Als nächstes werden die **"Intent"** definiert. Die **"Intent" sind Handler**, die verwenden werden für die Anfrage an **"mein trello board"** Skill.
 
 Es wurde vier Händlers definiert:
 
