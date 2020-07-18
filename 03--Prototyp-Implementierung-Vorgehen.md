@@ -126,7 +126,7 @@ Kurzbeschreibung der Abhängigkeiten:
 
 ## **Architektur**
 
-Für Umsetzung der Architektur, wurden der RequestHandler und das Trello API verwendet.
+Für die Umsetzung der Architektur, wurden der RequestHandler und das Trello API verwendet.
 
 ### **RequestHandler**
 
