@@ -22,15 +22,15 @@ Vor der vollständigen Erstellung des Skills, wird darum gebeten ein Template au
 
 
 Für unseren Prototyp wurde **"Hello Word Skill"** verwendet und nach einem Klick auf **"continue with template"** Button, wurde der Skill erfolgreich erstellt.
-Dazu wird der Anwender direkt zu den Dashboard weitergeleitet wo er das **"skill invocation name"** eingeben kann.
-Das **"skill invocation name"** ist der name mit denen der Skill angetriggert wird. Wir haben uns entschieden der Skill mit dem Name **"mein trello Board"** anzutriggern.
+Dazu wird direkt zum Dashboard weitergeleitet wo das **"skill invocation name"** eingegeben werden kann.
+Das **"skill invocation name"** ist der name mit dem das Skill angetriggert wird. Wir haben uns entschieden das Skill mit dem Namen **"mein trello Board"** anzutriggern.
 
 ![6](https://user-images.githubusercontent.com/62958158/87524108-0f229d00-c688-11ea-8ac0-1e29d70818c6.JPG)
 
 
-Als nächstes werden die **"Intent"** definiert. Die **"Intent" sind Handler**, die verwenden werden für die Anfrage an **"mein trello board"** Skill.
+Als nächstes werden die **"Intent"** definiert. Die **"Intent" sind Handler**, die verwendet werden können für die Anfrage an **"mein trello board"** Skill.
 
-Es wurde vier Händlers definiert:
+Es wurden vier Händler definiert:
 
       ListTasktIntent
       AssignTaskIntent
@@ -39,19 +39,19 @@ Es wurde vier Händlers definiert:
 
 **ListTasktIntent**
 
-In dem ListTasktIntent wird die Aufgabelaufleistungsanfrage entgegen genommen und an dem Lambda Funktion weitergeleitet. Der eingegebenen Parameter hier ist **der Name der Trello List**. Dazu wurde auch der Utterance definiert. Unter Utterance versteht man eine Beispielfrage, welche an Alexa gestellt wird, um diesen Händler zu starten. Für unsere Implementierung wurde die folgende Frage als Utterance definiert: **Was steht als Aufgaben auf {list}**.
+Im ListTasktIntent wird die Aufgabenlaufleistungsanfrage entgegen genommen und an die Lambda Funktion weitergeleitet. Der eingegebene Parameter hier ist **der Name der Trello List**. Dazu wurde auch das Utterance definiert. Unter Utterance versteht man eine Beispielfrage, welche an Alexa gestellt wird, um diesen Händler zu starten. Für unsere Implementierung wurde die folgende Frage als Utterance definiert: **Was steht als Aufgaben auf {list}**.
 
 **AssignTaskIntent** 
 
-In dem AssignTaskIntent wird die Zuweisungsanfrage entgegen genommen. Der Utterance wurde wie folgt dargestellt:**weise {task} von der Liste {list} an {username}** zu. Der Parameter {task} kann mit der Benennung der Trello Board Task ersetzt werden und der Parameter {list} kann mit der Listenname ersetzt werden, wo der Task sich befindet. Mit dem {username} ist der Trello Nutzer, an dem die Aufgabe zugewiesen wird, gemeint.
+Im AssignTaskIntent wird die Zuweisungsanfrage entgegen genommen. Das Utterance wurde wie folgt dargestellt:**weise {task} von der Liste {list} an {username}** zu. Der Parameter {task} kann mit der Benennung der Trello Board Task ersetzt werden und der Parameter {list} kann mit dem Listennamen ersetzt werden, wo der Task sich befindet. Mit dem {username} ist der Trello Nutzer, dem die Aufgabe zugewiesen wird, gemeint.
 
 **DeleteTaskIntent**
 
-Dieses Intent wird verwendet als Handler um die Entfernung einer Aufgabe von einer Liste zu ermöglichen. Der utterance wurde wie folgt definiert: **entfern {task} von {list}**.
+Dieses Intent wird verwendet als Handler um die Entfernung einer Aufgabe von einer Liste zu ermöglichen. Das Utterance wurde wie folgt definiert: **entfern {task} von {list}**.
 
 **MoveTaskIntent**
 
-Unter der MoveTaskIntent, wird eine Aufgabe von einer Liste in eine andere verschieben. Der utterance ist: **{setzte} task auf {list}**
+Unter der MoveTaskIntent, wird eine Aufgabe von einer Liste in eine andere verschoben. Das Utterance ist: **{setzte} task auf {list}**
 
 Nach der erfolgreiche Erstellung des Skills, wird nun die Lambda Funktion erstellt. Die lambda Funktion wird eine Anfrage vom Alexa Skill bekommen und daraus einen REST Aufruf auf die Trello Board durchführen und die Rückmeldung an dem Skill zurückschicken.
 
