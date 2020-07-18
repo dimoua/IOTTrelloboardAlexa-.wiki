@@ -1,3 +1,6 @@
+Alexa Skill ist das Spracherlebnis des Cloud-basierten Sprachdienstes von Amazon Alexa, der die Interaktion zwischen Benutzern und Alexa-Geräten und ihren Diensten übernimmt. Alexa-Skill verwenden normalerweise AWS Lambda-Funktionen oder REST-API-Webdienste als Backends, um Interaktionslogik bereitzustellen.
+
+In diesem Kapitel wird kurz beschrieben, wie eine solche Alexa-Funktion und ihr Backend für AWS Lambda-Funktionen erstellt werden. Voraussetzungen sind Konten, die in Amazon Developer Console und AWS Management Console erstellt wurden.
 
 # **Frontend Entwicklung**
 
