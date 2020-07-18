@@ -153,15 +153,15 @@ Bei dem Aufruf dieses Handlers, wird die Anwendung beendet.
 Dieser Handler bietet die nötige Untertützung bei der Bedienung.
 
 ### **Trello API**
-Trello bietet eine einfache RESTful-Web-API (hier dokumentiert), bei der jeder Ressourcentyp (z. B. eine Karte, ein Board oder ein Mitglied) einen URI hat, mit dem Sie interagieren können. Wenn Sie beispielsweise die API verwenden möchten, um Informationen zum Trello-Board abzurufen, kann der Aufbau des URIs wie folgt aussehen: https://api.trello.com/1/boards/<board-id>.
+Trello bietet eine einfache RESTful-Web-API (hier dokumentiert), bei der jeder Ressourcentyp (z. B. eine Karte, ein Board oder ein Mitglied) eine URI(Universal Resource Identifier) hat, mit dem interagiert wird. Wenn beispielsweise die API verwendet werden sollte, um Informationen zum Trello-Board abzurufen, kann der Aufbau der URIs wie folgt aussehen: https://api.trello.com/1/boards/<board-id>.
 
-     Alle API Anfrage geht über https://api.trello.com
-     Der /1 path von URI ist die API Version.
-     Der /boards Teil bedeutet, dass wir die Anfrage an Trello Board schicken
-     <board-id> ist die Identifikation von dem Board an welcher die Anfrage geschickt wird.
+     Alle API Anfragen gehen über https://api.trello.com
+     Der /1 path der URI ist die API Version.
+     Der /boards Teil bedeutet, dass die Anfrage zum Trello Board geschickt wird
+     <board-id> ist die Identifikation des Boards an welches die Anfrage geschickt wird.
 
-Ergänzend zu der URI wird ein Anwendungsschlüssel gebraucht, um auf das Trello-Board zugreiffen zu können. Die Anwendungsschlüssel lässt sich generieren, indem einen Benutzer sich bei Trello anmelden und dann https://trello.com/1/appKey/generate besucht.
-Bei Anforderungen an Trello, kann w je nach dem Resourcen-Typ die URI wie folgt ausehen: https://api.trello.com/1/board/<board-id>?key=<Anwendunschlüssel>.
+Ergänzend zur URI wird ein Anwendungsschlüssel gebraucht, um auf das Trello-Board zugreiffen zu können. Der Anwendungsschlüssel lässt sich generieren, indem sich bei Trello angemeldet und dann https://trello.com/1/appKey/generate besucht wird.
+Bei Anforderungen an Trello, kann je nach Resourcen-Typ die URI wie folgt ausehen: https://api.trello.com/1/board/<board-id>?key=<Anwendunschlüssel>.
 
 
 ![2020_07_16_15_43_27_Fotos](https://user-images.githubusercontent.com/62958158/87678553-63f31000-c77b-11ea-966c-8c77a9d3d318.png)
