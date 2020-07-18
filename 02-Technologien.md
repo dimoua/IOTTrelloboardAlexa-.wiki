@@ -37,4 +37,6 @@ Auf das folgende Bild werden die allgemeine Vorteile des Trello Boards dargestel
 
 ![2020_06_30_21_49_39_Trello_nutzen_in_KMU_Hilfe_bei_der_Einführung_Unternehmensberatung_Axel_Sch](https://user-images.githubusercontent.com/62958158/86170655-bd243800-bb1b-11ea-823d-a4c6e18b07ca.png)
 
+API steht für Application programming Interface und ist eine Anwendungsschnittstelle( genauer Schnittstelle zur Programmierung von Anwendungen), der von einem Softwaresystem anderen Programmen zur Anbindung an das System zur Verfügung gestellt wird.
+
 ![2020_06_27_22_27_34_API](https://user-images.githubusercontent.com/62958158/87337880-7df6dd80-c544-11ea-9e24-8d72360a4c77.png)
