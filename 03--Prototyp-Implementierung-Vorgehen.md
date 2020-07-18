@@ -1,21 +1,21 @@
-Alexa Skill ist das Spracherlebnis des Cloud-basierten Sprachdienstes von Amazon Alexa, der die Interaktion zwischen Benutzern und Alexa-Geräten und ihren Diensten übernimmt. Alexa-Skill verwenden normalerweise AWS Lambda-Funktionen oder REST-API-Webdienste als Backends, um Interaktionslogik bereitzustellen.
+Alexa Skill ist das Spracherlebnis des Cloud-basierten Sprachdienstes von Amazon Alexa, das die Interaktion zwischen Benutzern und Alexa-Geräten und ihren Diensten übernimmt. Alexa-Skill verwendet normalerweise AWS Lambda-Funktionen oder REST-API-Webdienste als Backend, um Interaktionslogik bereitzustellen.
 
-In diesem Kapitel wird kurz beschrieben, wie eine solche Alexa-Funktion und ihr Backend für AWS Lambda-Funktionen erstellt werden. Voraussetzungen sind Konten, die in Amazon Developer Console und AWS Management Console erstellt wurden.
+In diesem Kapitel wird kurz beschrieben, wie eine solche Alexa-Funktion und ihr Backend für AWS Lambda-Funktionen erstellt werden können. Voraussetzungen sind Konten, die in Amazon Developer Console und AWS Management Console erstellt wurden.
 
 # **Frontend Entwicklung**
 
 ## **Erstellung des Skills in Alexa developer Console**
 
-Um dem Skill in Alexa Developer Konsole zu erstellen, wurde uns ein Amazon Konto von dem Herman Hollerith Zentrum zur Verfügung gestellt. Sobald man mit der Amazon Konto erfolgreich angemeldet ist, musste er der Reite "Skills" auswählen. Es öffnete sich ein Fenster, wo der Skillname und Sprache aufgefordert sind.
+Um ein Skill in Alexa Developer Konsole erstellen zu können, wurde uns ein Amazon Konto vom Herman Hollerith Zentrum zur Verfügung gestellt. Sobald mit dem Amazon Konto erfolgreich angemeldet worden ist, musst der Reite "Skills" augewählt werden. Ein Fenster wird aufgemacht mit der Aufforderung, einen Skillnamen und eine Sprache einzugeben.
 
 ![0](https://user-images.githubusercontent.com/62958158/87520638-8a358480-c683-11ea-8443-585eda068c2d.JPG)
 
-Nach entsprechende Eingabe kann der Anwender auf "Create Skill" drücken.
+Nach entsprechender Eingabe kann auf "Create Skill" gedrückt werden.
 
 ![create_skill_1](https://user-images.githubusercontent.com/62958158/87520852-d385d400-c683-11ea-9942-f8f98321bb5e.JPG)
 
 
-Vor der vollständigen Erstellung des Skills, wird der Anwender gebeten ein Template auszuwählen, welches zu seinem Skill hinzugefügt wird.
+Vor der vollständigen Erstellung des Skills, wird darum gebeten ein Template auszuwählen, welches zu seinem Skill hinzugefügt wird.
 
 
 ![create_skill_2](https://user-images.githubusercontent.com/62958158/87523982-e6020c80-c687-11ea-9dd1-de9822539a03.JPG)
